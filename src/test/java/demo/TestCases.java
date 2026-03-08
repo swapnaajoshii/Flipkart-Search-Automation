@@ -6,10 +6,13 @@ import org.openqa.selenium.chrome.ChromeDriverService;
 import org.openqa.selenium.chrome.ChromeOptions;
 import org.openqa.selenium.logging.LogType;
 import org.openqa.selenium.logging.LoggingPreferences;
+import org.openqa.selenium.support.ui.ExpectedConditions;
+import org.openqa.selenium.support.ui.WebDriverWait;
 import org.testng.annotations.AfterTest;
 import org.testng.annotations.BeforeTest;
 import org.testng.annotations.Test;
 
+import java.time.Duration;
 import java.util.ArrayList;
 import java.util.List;
 import java.util.logging.Level;
@@ -21,15 +24,44 @@ import demo.wrappers.Wrappers;
 public class TestCases {
     ChromeDriver driver;
 
-    /*
-     * TODO: Write your tests here with testng @Test annotation. 
-     * Follow `testCase01` `testCase02`... format or what is provided in instructions
-     */
+    @Test
+    public void testCase01() throws InterruptedException {
+        System.out.println("Start : TestCase01");
+        driver.get("https://www.flipkart.com");
+        Thread.sleep(3000);
+        
+        WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(10));
+        
+        Wrappers.searchProduct(driver, "Washing Machine");
+        Thread.sleep(3000);
+        Wrappers.sortByPopularity(driver);
+        Thread.sleep(3000);
+        Wrappers.countItemsWithRatingLessThanOrEqual(driver, 4);
+        System.out.println("End : TestCase01");
+    }
 
-     
-    /*
-     * Do not change the provided methods unless necessary, they will help in automation and assessment
-     */
+    @Test
+    public void testCase02() throws InterruptedException {
+        System.out.println("Start : TestCase02");
+        driver.get("https://www.flipkart.com");
+        Thread.sleep(3000);
+        Wrappers.searchProduct(driver, "iPhone");
+        Thread.sleep(3000);
+        Wrappers.printItemsWithDiscount(driver, 17);
+        System.out.println("End : TestCase02");
+    }
+
+    @Test
+    public void testCase03() throws InterruptedException {
+        System.out.println("Start : TestCase03");
+        driver.get("https://www.flipkart.com");
+        Thread.sleep(3000);
+        Wrappers.searchProduct(driver, "Coffee Mug");
+        Thread.sleep(3000);
+        Wrappers.filterByRatingAndPrintTopReviewed(driver, 4.0, 5);
+        System.out.println("End : TestCase03");
+    }
+
     @BeforeTest
     public void startBrowser()
     {
@@ -56,7 +88,7 @@ public class TestCases {
     @AfterTest
     public void endTest()
     {
-        driver.close();
+       driver.close();
         driver.quit();
 
     }

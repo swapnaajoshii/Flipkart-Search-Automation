@@ -1,0 +1,2682 @@
+[1772995620.271][INFO]: Starting ChromeDriver 145.0.7632.117 (de4e5d6e13b995f5e04137970c0e8ec456017467-refs/branch-heads/7632@{#3101}) on port 24829
+[1772995620.271][INFO]: Please see https://chromedriver.chromium.org/security-considerations for suggestions on keeping ChromeDriver safe.
+[1772995620.282][INFO]: ChromeDriver was started successfully on port 24829
+[1772995620.480][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND InitSession {
+   "capabilities": {
+      "firstMatch": [ {
+         "browserName": "chrome",
+         "goog:chromeOptions": {
+            "args": [ "--remote-allow-origins=*" ],
+            "binary": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe",
+            "extensions": [  ]
+         },
+         "goog:loggingPrefs": {
+            "browser": "ALL",
+            "driver": "ALL"
+         }
+      } ]
+   }
+}
+[1772995620.482][INFO]: Populating Preferences file: {
+   "alternate_error_pages": {
+      "enabled": false
+   },
+   "autofill": {
+      "enabled": false
+   },
+   "browser": {
+      "check_default_browser": false
+   },
+   "distribution": {
+      "import_bookmarks": false,
+      "import_history": false,
+      "import_search_engine": false,
+      "make_chrome_default_for_user": false,
+      "skip_first_run_ui": true
+   },
+   "dns_prefetching": {
+      "enabled": false
+   },
+   "profile": {
+      "content_settings": {
+         "pattern_pairs": {
+            "https://*,*": {
+               "media-stream": {
+                  "audio": "Default",
+                  "video": "Default"
+               }
+            }
+         }
+      },
+      "default_content_setting_values": {
+         "geolocation": 1
+      },
+      "default_content_settings": {
+         "geolocation": 1,
+         "mouselock": 1,
+         "notifications": 1,
+         "popups": 1,
+         "ppapi-broker": 1
+      },
+      "password_manager_enabled": false
+   },
+   "safebrowsing": {
+      "enabled": false
+   },
+   "search": {
+      "suggest_enabled": false
+   },
+   "translate": {
+      "enabled": false
+   }
+}
+[1772995620.484][INFO]: Populating Local State file: {
+   "background_mode": {
+      "enabled": false
+   },
+   "ssl": {
+      "rev_checking": {
+         "enabled": false
+      }
+   }
+}
+[1772995620.488][INFO]: ChromeDriver supports communication with Chrome via pipes. This is more reliable and more secure.
+[1772995620.488][INFO]: Use the --remote-debugging-pipe Chrome switch instead of the default --remote-debugging-port to enable this communication mode.
+[1772995620.491][INFO]: Launching chrome: "C:\Program Files\Google\Chrome\Application\chrome.exe" --allow-pre-commit-input --disable-background-networking --disable-background-timer-throttling --disable-backgrounding-occluded-windows --disable-client-side-phishing-detection --disable-default-apps --disable-features=IgnoreDuplicateNavs,Prewarm --disable-hang-monitor --disable-popup-blocking --disable-prompt-on-repost --disable-sync --enable-automation --enable-logging --log-level=0 --no-first-run --no-service-autorun --password-store=basic --remote-allow-origins=* --remote-debugging-port=0 --test-type=webdriver --use-mock-keychain --user-data-dir="C:\Users\SWAJOS~1\AppData\Local\Temp\scoped_dir31168_1911613906" data:,
+[1772995621.578][INFO]: resolved localhost to ["::1","127.0.0.1"]
+[1772995621.598][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE InitSession {
+   "capabilities": {
+      "acceptInsecureCerts": false,
+      "browserName": "chrome",
+      "browserVersion": "145.0.7632.160",
+      "chrome": {
+         "chromedriverVersion": "145.0.7632.117 (de4e5d6e13b995f5e04137970c0e8ec456017467-refs/branch-heads/7632@{#3101})",
+         "userDataDir": "C:\\Users\\SWAJOS~1\\AppData\\Local\\Temp\\scoped_dir31168_1911613906"
+      },
+      "fedcm:accounts": true,
+      "goog:chromeOptions": {
+         "debuggerAddress": "localhost:52140"
+      },
+      "goog:processID": 36112,
+      "networkConnectionEnabled": false,
+      "pageLoadStrategy": "normal",
+      "platformName": "windows",
+      "proxy": {
+      },
+      "setWindowRect": true,
+      "strictFileInteractability": false,
+      "timeouts": {
+         "implicit": 0,
+         "pageLoad": 300000,
+         "script": 30000
+      },
+      "unhandledPromptBehavior": "dismiss and notify",
+      "webauthn:extension:credBlob": true,
+      "webauthn:extension:largeBlob": true,
+      "webauthn:extension:minPinLength": true,
+      "webauthn:extension:prf": true,
+      "~~~": "..."
+   },
+   "sessionId": "5dba9df0b54c3377f296e7a4e55760c0"
+}
+[1772995621.750][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND MaximizeWindow {
+}
+[1772995621.750][INFO]: Waiting for pending navigations...
+[1772995621.753][INFO]: Done waiting for pending navigations. Status: ok
+[1772995621.783][INFO]: Waiting for pending navigations...
+[1772995621.784][INFO]: Done waiting for pending navigations. Status: ok
+[1772995621.785][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE MaximizeWindow {
+   "height": 832,
+   "width": 1552,
+   "x": -7,
+   "y": -7
+}
+[1772995621.802][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND Navigate {
+   "url": "https://www.flipkart.com"
+}
+[1772995621.802][INFO]: Waiting for pending navigations...
+[1772995621.803][INFO]: Done waiting for pending navigations. Status: ok
+[1772995624.921][INFO]: Waiting for pending navigations...
+[1772995629.143][INFO]: Done waiting for pending navigations. Status: ok
+[1772995629.143][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE Navigate
+[1772995632.159][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND FindElement {
+   "using": "css selector",
+   "value": "*[name='q']"
+}
+[1772995632.160][INFO]: Waiting for pending navigations...
+[1772995632.163][INFO]: Done waiting for pending navigations. Status: ok
+[1772995632.189][INFO]: Waiting for pending navigations...
+[1772995632.199][INFO]: Done waiting for pending navigations. Status: ok
+[1772995632.199][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE FindElement {
+   "element-6066-11e4-a52e-4f735466cecf": "f.DE4CB31DDBF4AAAC5011770682083859.d.55ECD02C480095489CBF9F53C3405145.e.54"
+}
+[1772995632.206][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND ClearElement {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.55ECD02C480095489CBF9F53C3405145.e.54"
+}
+[1772995632.207][INFO]: Waiting for pending navigations...
+[1772995632.208][INFO]: Done waiting for pending navigations. Status: ok
+[1772995632.240][INFO]: 
+	=== NOTE: ===
+	The Clear command in ChromeDriver 2.43 and above
+	has been updated to conform to the current standard,
+	including raising blur event after clearing.
+
+[1772995632.251][INFO]: Waiting for pending navigations...
+[1772995632.252][INFO]: Done waiting for pending navigations. Status: ok
+[1772995632.252][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE ClearElement
+[1772995632.257][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND TypeElement {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.55ECD02C480095489CBF9F53C3405145.e.54",
+   "text": "Washing Machine",
+   "value": [ "W", "a", "s", "h", "i", "n", "g", " ", "M", "a", "c", "h", "i", "n", "e" ]
+}
+[1772995632.257][INFO]: Waiting for pending navigations...
+[1772995632.259][INFO]: Done waiting for pending navigations. Status: ok
+[1772995632.397][INFO]: Waiting for pending navigations...
+[1772995632.402][INFO]: Done waiting for pending navigations. Status: ok
+[1772995632.402][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE TypeElement
+[1772995632.408][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND ExecuteScript {
+   "args": [ {
+      "element-6066-11e4-a52e-4f735466cecf": "f.DE4CB31DDBF4AAAC5011770682083859.d.55ECD02C480095489CBF9F53C3405145.e.54"
+   } ],
+   "script": "/* submitForm */var form = arguments[0];\nwhile (form.nodeName != \"FORM\" && form.parentNode) {\n  form = form.parentNode;\n}\nif (!form) { throw Error('Unable to find containing form element'); }\nif (!form.ownerDocument) { throw Error('Unable to find owning document'); }\nvar e = form.ownerDocument.createEvent('Event');\ne.initEvent('submit', true, true);\nif (form.dispatchEvent(e)) { HTMLFormElement.prototype.submit.call(form) }\n"
+}
+[1772995632.408][INFO]: Waiting for pending navigations...
+[1772995632.409][INFO]: Done waiting for pending navigations. Status: ok
+[1772995632.425][INFO]: Waiting for pending navigations...
+[1772995637.331][INFO]: Done waiting for pending navigations. Status: ok
+[1772995637.331][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE ExecuteScript null
+[1772995640.348][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND FindElement {
+   "using": "xpath",
+   "value": "//div[text()='Popularity']"
+}
+[1772995640.352][INFO]: Waiting for pending navigations...
+[1772995644.631][INFO]: Done waiting for pending navigations. Status: ok
+[1772995644.667][INFO]: Waiting for pending navigations...
+[1772995644.668][INFO]: Done waiting for pending navigations. Status: ok
+[1772995644.668][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE FindElement {
+   "element-6066-11e4-a52e-4f735466cecf": "f.DE4CB31DDBF4AAAC5011770682083859.d.971930C51AAA05665B8E72525944B128.e.248"
+}
+[1772995644.672][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND ClickElement {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.971930C51AAA05665B8E72525944B128.e.248"
+}
+[1772995644.672][INFO]: Waiting for pending navigations...
+[1772995644.674][INFO]: Done waiting for pending navigations. Status: ok
+[1772995644.839][INFO]: Waiting for pending navigations...
+[1772995644.844][INFO]: Done waiting for pending navigations. Status: ok
+[1772995644.844][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE ClickElement
+[1772995647.866][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND FindElements {
+   "using": "xpath",
+   "value": "//div[@class='col col-7-12']//div[@class='a7saXW']//span[@class='CjyrHS']"
+}
+[1772995647.866][INFO]: Waiting for pending navigations...
+[1772995647.870][INFO]: Done waiting for pending navigations. Status: ok
+[1772995647.882][INFO]: Waiting for pending navigations...
+[1772995647.884][INFO]: Done waiting for pending navigations. Status: ok
+[1772995647.884][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE FindElements [ {
+   "element-6066-11e4-a52e-4f735466cecf": "f.DE4CB31DDBF4AAAC5011770682083859.d.971930C51AAA05665B8E72525944B128.e.249"
+}, {
+   "element-6066-11e4-a52e-4f735466cecf": "f.DE4CB31DDBF4AAAC5011770682083859.d.971930C51AAA05665B8E72525944B128.e.250"
+}, {
+   "element-6066-11e4-a52e-4f735466cecf": "f.DE4CB31DDBF4AAAC5011770682083859.d.971930C51AAA05665B8E72525944B128.e.251"
+}, {
+   "element-6066-11e4-a52e-4f735466cecf": "f.DE4CB31DDBF4AAAC5011770682083859.d.971930C51AAA05665B8E72525944B128.e.252"
+}, {
+   "element-6066-11e4-a52e-4f735466cecf": "f.DE4CB31DDBF4AAAC5011770682083859.d.971930C51AAA05665B8E72525944B128.e.253"
+}, {
+   "element-6066-11e4-a52e-4f735466cecf": "f.DE4CB31DDBF4AAAC5011770682083859.d.971930C51AAA05665B8E72525944B128.e.254"
+}, {
+   "element-6066-11e4-a52e-4f735466cecf": "f.DE4CB31DDBF4AAAC5011770682083859.d.971930C51AAA05665B8E72525944B128.e.255"
+}, {
+   "element-6066-11e4-a52e-4f735466cecf": "f.DE4CB31DDBF4AAAC5011770682083859.d.971930C51AAA05665B8E72525944B128.e.256"
+}, {
+   "element-6066-11e4-a52e-4f735466cecf": "f.DE4CB31DDBF4AAAC5011770682083859.d.971930C51AAA05665B8E72525944B128.e.257"
+}, {
+   "element-6066-11e4-a52e-4f735466cecf": "f.DE4CB31DDBF4AAAC5011770682083859.d.971930C51AAA05665B8E72525944B128.e.258"
+}, {
+   "element-6066-11e4-a52e-4f735466cecf": "f.DE4CB31DDBF4AAAC5011770682083859.d.971930C51AAA05665B8E72525944B128.e.259"
+}, {
+   "element-6066-11e4-a52e-4f735466cecf": "f.DE4CB31DDBF4AAAC5011770682083859.d.971930C51AAA05665B8E72525944B128.e.260"
+}, {
+   "element-6066-11e4-a52e-4f735466cecf": "f.DE4CB31DDBF4AAAC5011770682083859.d.971930C51AAA05665B8E72525944B128.e.261"
+}, {
+   "element-6066-11e4-a52e-4f735466cecf": "f.DE4CB31DDBF4AAAC5011770682083859.d.971930C51AAA05665B8E72525944B128.e.262"
+}, {
+   "element-6066-11e4-a52e-4f735466cecf": "f.DE4CB31DDBF4AAAC5011770682083859.d.971930C51AAA05665B8E72525944B128.e.263"
+}, {
+   "element-6066-11e4-a52e-4f735466cecf": "f.DE4CB31DDBF4AAAC5011770682083859.d.971930C51AAA05665B8E72525944B128.e.264"
+}, {
+   "element-6066-11e4-a52e-4f735466cecf": "f.DE4CB31DDBF4AAAC5011770682083859.d.971930C51AAA05665B8E72525944B128.e.265"
+}, {
+   "element-6066-11e4-a52e-4f735466cecf": "f.DE4CB31DDBF4AAAC5011770682083859.d.971930C51AAA05665B8E72525944B128.e.266"
+}, {
+   "element-6066-11e4-a52e-4f735466cecf": "f.DE4CB31DDBF4AAAC5011770682083859.d.971930C51AAA05665B8E72525944B128.e.267"
+}, "..." ]
+[1772995647.889][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND GetElementText {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.971930C51AAA05665B8E72525944B128.e.249"
+}
+[1772995647.889][INFO]: Waiting for pending navigations...
+[1772995647.891][INFO]: Done waiting for pending navigations. Status: ok
+[1772995647.906][INFO]: Waiting for pending navigations...
+[1772995647.909][INFO]: Done waiting for pending navigations. Status: ok
+[1772995647.909][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE GetElementText "4.3"
+[1772995647.913][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND GetElementText {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.971930C51AAA05665B8E72525944B128.e.250"
+}
+[1772995647.913][INFO]: Waiting for pending navigations...
+[1772995647.918][INFO]: Done waiting for pending navigations. Status: ok
+[1772995647.959][INFO]: Waiting for pending navigations...
+[1772995647.960][INFO]: Done waiting for pending navigations. Status: ok
+[1772995647.960][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE GetElementText "4.5"
+[1772995647.963][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND GetElementText {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.971930C51AAA05665B8E72525944B128.e.251"
+}
+[1772995647.963][INFO]: Waiting for pending navigations...
+[1772995647.964][INFO]: Done waiting for pending navigations. Status: ok
+[1772995647.977][INFO]: Waiting for pending navigations...
+[1772995647.979][INFO]: Done waiting for pending navigations. Status: ok
+[1772995647.980][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE GetElementText "4.4"
+[1772995647.985][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND GetElementText {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.971930C51AAA05665B8E72525944B128.e.252"
+}
+[1772995647.985][INFO]: Waiting for pending navigations...
+[1772995647.986][INFO]: Done waiting for pending navigations. Status: ok
+[1772995647.999][INFO]: Waiting for pending navigations...
+[1772995648.000][INFO]: Done waiting for pending navigations. Status: ok
+[1772995648.000][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE GetElementText "4.3"
+[1772995648.004][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND GetElementText {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.971930C51AAA05665B8E72525944B128.e.253"
+}
+[1772995648.004][INFO]: Waiting for pending navigations...
+[1772995648.005][INFO]: Done waiting for pending navigations. Status: ok
+[1772995648.039][INFO]: Waiting for pending navigations...
+[1772995648.047][INFO]: Done waiting for pending navigations. Status: ok
+[1772995648.047][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE GetElementText "4.3"
+[1772995648.056][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND GetElementText {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.971930C51AAA05665B8E72525944B128.e.254"
+}
+[1772995648.057][INFO]: Waiting for pending navigations...
+[1772995648.061][INFO]: Done waiting for pending navigations. Status: ok
+[1772995648.073][INFO]: Waiting for pending navigations...
+[1772995648.074][INFO]: Done waiting for pending navigations. Status: ok
+[1772995648.074][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE GetElementText "4.1"
+[1772995648.079][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND GetElementText {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.971930C51AAA05665B8E72525944B128.e.255"
+}
+[1772995648.080][INFO]: Waiting for pending navigations...
+[1772995648.081][INFO]: Done waiting for pending navigations. Status: ok
+[1772995648.092][INFO]: Waiting for pending navigations...
+[1772995648.093][INFO]: Done waiting for pending navigations. Status: ok
+[1772995648.094][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE GetElementText "4.2"
+[1772995648.099][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND GetElementText {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.971930C51AAA05665B8E72525944B128.e.256"
+}
+[1772995648.099][INFO]: Waiting for pending navigations...
+[1772995648.100][INFO]: Done waiting for pending navigations. Status: ok
+[1772995648.110][INFO]: Waiting for pending navigations...
+[1772995648.111][INFO]: Done waiting for pending navigations. Status: ok
+[1772995648.111][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE GetElementText "4.3"
+[1772995648.115][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND GetElementText {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.971930C51AAA05665B8E72525944B128.e.257"
+}
+[1772995648.115][INFO]: Waiting for pending navigations...
+[1772995648.116][INFO]: Done waiting for pending navigations. Status: ok
+[1772995648.132][INFO]: Waiting for pending navigations...
+[1772995648.134][INFO]: Done waiting for pending navigations. Status: ok
+[1772995648.134][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE GetElementText "4.4"
+[1772995648.138][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND GetElementText {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.971930C51AAA05665B8E72525944B128.e.258"
+}
+[1772995648.138][INFO]: Waiting for pending navigations...
+[1772995648.140][INFO]: Done waiting for pending navigations. Status: ok
+[1772995648.149][INFO]: Waiting for pending navigations...
+[1772995648.150][INFO]: Done waiting for pending navigations. Status: ok
+[1772995648.150][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE GetElementText "4.4"
+[1772995648.153][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND GetElementText {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.971930C51AAA05665B8E72525944B128.e.259"
+}
+[1772995648.154][INFO]: Waiting for pending navigations...
+[1772995648.155][INFO]: Done waiting for pending navigations. Status: ok
+[1772995648.173][INFO]: Waiting for pending navigations...
+[1772995648.174][INFO]: Done waiting for pending navigations. Status: ok
+[1772995648.174][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE GetElementText "4.3"
+[1772995648.179][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND GetElementText {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.971930C51AAA05665B8E72525944B128.e.260"
+}
+[1772995648.179][INFO]: Waiting for pending navigations...
+[1772995648.180][INFO]: Done waiting for pending navigations. Status: ok
+[1772995648.194][INFO]: Waiting for pending navigations...
+[1772995648.196][INFO]: Done waiting for pending navigations. Status: ok
+[1772995648.196][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE GetElementText "4.5"
+[1772995648.200][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND GetElementText {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.971930C51AAA05665B8E72525944B128.e.261"
+}
+[1772995648.201][INFO]: Waiting for pending navigations...
+[1772995648.204][INFO]: Done waiting for pending navigations. Status: ok
+[1772995648.236][INFO]: Waiting for pending navigations...
+[1772995648.237][INFO]: Done waiting for pending navigations. Status: ok
+[1772995648.237][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE GetElementText "4.3"
+[1772995648.241][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND GetElementText {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.971930C51AAA05665B8E72525944B128.e.262"
+}
+[1772995648.241][INFO]: Waiting for pending navigations...
+[1772995648.242][INFO]: Done waiting for pending navigations. Status: ok
+[1772995648.252][INFO]: Waiting for pending navigations...
+[1772995648.253][INFO]: Done waiting for pending navigations. Status: ok
+[1772995648.253][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE GetElementText "4.1"
+[1772995648.257][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND GetElementText {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.971930C51AAA05665B8E72525944B128.e.263"
+}
+[1772995648.257][INFO]: Waiting for pending navigations...
+[1772995648.258][INFO]: Done waiting for pending navigations. Status: ok
+[1772995648.268][INFO]: Waiting for pending navigations...
+[1772995648.269][INFO]: Done waiting for pending navigations. Status: ok
+[1772995648.269][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE GetElementText "4.3"
+[1772995648.272][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND GetElementText {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.971930C51AAA05665B8E72525944B128.e.264"
+}
+[1772995648.272][INFO]: Waiting for pending navigations...
+[1772995648.273][INFO]: Done waiting for pending navigations. Status: ok
+[1772995648.283][INFO]: Waiting for pending navigations...
+[1772995648.284][INFO]: Done waiting for pending navigations. Status: ok
+[1772995648.284][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE GetElementText "4.3"
+[1772995648.287][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND GetElementText {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.971930C51AAA05665B8E72525944B128.e.265"
+}
+[1772995648.287][INFO]: Waiting for pending navigations...
+[1772995648.293][INFO]: Done waiting for pending navigations. Status: ok
+[1772995648.301][INFO]: Waiting for pending navigations...
+[1772995648.301][INFO]: Done waiting for pending navigations. Status: ok
+[1772995648.302][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE GetElementText "4.3"
+[1772995648.305][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND GetElementText {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.971930C51AAA05665B8E72525944B128.e.266"
+}
+[1772995648.305][INFO]: Waiting for pending navigations...
+[1772995648.306][INFO]: Done waiting for pending navigations. Status: ok
+[1772995648.316][INFO]: Waiting for pending navigations...
+[1772995648.318][INFO]: Done waiting for pending navigations. Status: ok
+[1772995648.318][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE GetElementText "4.3"
+[1772995648.322][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND GetElementText {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.971930C51AAA05665B8E72525944B128.e.267"
+}
+[1772995648.322][INFO]: Waiting for pending navigations...
+[1772995648.325][INFO]: Done waiting for pending navigations. Status: ok
+[1772995648.332][INFO]: Waiting for pending navigations...
+[1772995648.333][INFO]: Done waiting for pending navigations. Status: ok
+[1772995648.333][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE GetElementText "4.3"
+[1772995648.336][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND GetElementText {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.971930C51AAA05665B8E72525944B128.e.268"
+}
+[1772995648.336][INFO]: Waiting for pending navigations...
+[1772995648.337][INFO]: Done waiting for pending navigations. Status: ok
+[1772995648.344][INFO]: Waiting for pending navigations...
+[1772995648.345][INFO]: Done waiting for pending navigations. Status: ok
+[1772995648.345][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE GetElementText "4.4"
+[1772995648.349][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND GetElementText {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.971930C51AAA05665B8E72525944B128.e.269"
+}
+[1772995648.349][INFO]: Waiting for pending navigations...
+[1772995648.350][INFO]: Done waiting for pending navigations. Status: ok
+[1772995648.359][INFO]: Waiting for pending navigations...
+[1772995648.361][INFO]: Done waiting for pending navigations. Status: ok
+[1772995648.361][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE GetElementText "4.2"
+[1772995648.366][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND GetElementText {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.971930C51AAA05665B8E72525944B128.e.270"
+}
+[1772995648.367][INFO]: Waiting for pending navigations...
+[1772995648.381][INFO]: Done waiting for pending navigations. Status: ok
+[1772995648.395][INFO]: Waiting for pending navigations...
+[1772995648.396][INFO]: Done waiting for pending navigations. Status: ok
+[1772995648.396][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE GetElementText "4.1"
+[1772995648.399][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND GetElementText {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.971930C51AAA05665B8E72525944B128.e.271"
+}
+[1772995648.399][INFO]: Waiting for pending navigations...
+[1772995648.400][INFO]: Done waiting for pending navigations. Status: ok
+[1772995648.406][INFO]: Waiting for pending navigations...
+[1772995648.407][INFO]: Done waiting for pending navigations. Status: ok
+[1772995648.407][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE GetElementText "4.4"
+[1772995648.410][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND GetElementText {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.971930C51AAA05665B8E72525944B128.e.272"
+}
+[1772995648.410][INFO]: Waiting for pending navigations...
+[1772995648.411][INFO]: Done waiting for pending navigations. Status: ok
+[1772995648.418][INFO]: Waiting for pending navigations...
+[1772995648.419][INFO]: Done waiting for pending navigations. Status: ok
+[1772995648.419][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE GetElementText "4.4"
+[1772995648.428][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND Navigate {
+   "url": "https://www.flipkart.com"
+}
+[1772995648.428][INFO]: Waiting for pending navigations...
+[1772995648.429][INFO]: Done waiting for pending navigations. Status: ok
+[1772995649.154][INFO]: Waiting for pending navigations...
+[1772995651.173][INFO]: Done waiting for pending navigations. Status: ok
+[1772995651.173][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE Navigate
+[1772995654.182][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND FindElement {
+   "using": "css selector",
+   "value": "*[name='q']"
+}
+[1772995654.183][INFO]: Waiting for pending navigations...
+[1772995654.183][INFO]: Done waiting for pending navigations. Status: ok
+[1772995654.191][INFO]: Waiting for pending navigations...
+[1772995654.194][INFO]: Done waiting for pending navigations. Status: ok
+[1772995654.194][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE FindElement {
+   "element-6066-11e4-a52e-4f735466cecf": "f.DE4CB31DDBF4AAAC5011770682083859.d.2AF3889B57FDA11D95EDB12B7887FFF5.e.321"
+}
+[1772995654.198][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND ClearElement {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.2AF3889B57FDA11D95EDB12B7887FFF5.e.321"
+}
+[1772995654.198][INFO]: Waiting for pending navigations...
+[1772995654.199][INFO]: Done waiting for pending navigations. Status: ok
+[1772995654.237][INFO]: Waiting for pending navigations...
+[1772995654.239][INFO]: Done waiting for pending navigations. Status: ok
+[1772995654.239][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE ClearElement
+[1772995654.244][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND TypeElement {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.2AF3889B57FDA11D95EDB12B7887FFF5.e.321",
+   "text": "iPhone",
+   "value": [ "i", "P", "h", "o", "n", "e" ]
+}
+[1772995654.244][INFO]: Waiting for pending navigations...
+[1772995654.246][INFO]: Done waiting for pending navigations. Status: ok
+[1772995654.381][INFO]: Waiting for pending navigations...
+[1772995654.388][INFO]: Done waiting for pending navigations. Status: ok
+[1772995654.388][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE TypeElement
+[1772995654.392][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND ExecuteScript {
+   "args": [ {
+      "element-6066-11e4-a52e-4f735466cecf": "f.DE4CB31DDBF4AAAC5011770682083859.d.2AF3889B57FDA11D95EDB12B7887FFF5.e.321"
+   } ],
+   "script": "/* submitForm */var form = arguments[0];\nwhile (form.nodeName != \"FORM\" && form.parentNode) {\n  form = form.parentNode;\n}\nif (!form) { throw Error('Unable to find containing form element'); }\nif (!form.ownerDocument) { throw Error('Unable to find owning document'); }\nvar e = form.ownerDocument.createEvent('Event');\ne.initEvent('submit', true, true);\nif (form.dispatchEvent(e)) { HTMLFormElement.prototype.submit.call(form) }\n"
+}
+[1772995654.392][INFO]: Waiting for pending navigations...
+[1772995654.394][INFO]: Done waiting for pending navigations. Status: ok
+[1772995654.405][INFO]: Waiting for pending navigations...
+[1772995657.142][INFO]: Done waiting for pending navigations. Status: ok
+[1772995657.142][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE ExecuteScript null
+[1772995660.167][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND FindElement {
+   "using": "xpath",
+   "value": "//div[@class='jIjQ8S']"
+}
+[1772995660.167][INFO]: Waiting for pending navigations...
+[1772995660.168][INFO]: Done waiting for pending navigations. Status: ok
+[1772995660.180][INFO]: Waiting for pending navigations...
+[1772995660.182][INFO]: Done waiting for pending navigations. Status: ok
+[1772995660.182][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE FindElement {
+   "element-6066-11e4-a52e-4f735466cecf": "f.DE4CB31DDBF4AAAC5011770682083859.d.457A5C747B2A25772356AEAE27194F38.e.535"
+}
+[1772995660.185][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND FindElements {
+   "using": "xpath",
+   "value": "//div[@class='jIjQ8S']"
+}
+[1772995660.185][INFO]: Waiting for pending navigations...
+[1772995660.186][INFO]: Done waiting for pending navigations. Status: ok
+[1772995660.199][INFO]: Waiting for pending navigations...
+[1772995660.201][INFO]: Done waiting for pending navigations. Status: ok
+[1772995660.201][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE FindElements [ {
+   "element-6066-11e4-a52e-4f735466cecf": "f.DE4CB31DDBF4AAAC5011770682083859.d.457A5C747B2A25772356AEAE27194F38.e.535"
+}, {
+   "element-6066-11e4-a52e-4f735466cecf": "f.DE4CB31DDBF4AAAC5011770682083859.d.457A5C747B2A25772356AEAE27194F38.e.536"
+}, {
+   "element-6066-11e4-a52e-4f735466cecf": "f.DE4CB31DDBF4AAAC5011770682083859.d.457A5C747B2A25772356AEAE27194F38.e.537"
+}, {
+   "element-6066-11e4-a52e-4f735466cecf": "f.DE4CB31DDBF4AAAC5011770682083859.d.457A5C747B2A25772356AEAE27194F38.e.538"
+}, {
+   "element-6066-11e4-a52e-4f735466cecf": "f.DE4CB31DDBF4AAAC5011770682083859.d.457A5C747B2A25772356AEAE27194F38.e.539"
+}, {
+   "element-6066-11e4-a52e-4f735466cecf": "f.DE4CB31DDBF4AAAC5011770682083859.d.457A5C747B2A25772356AEAE27194F38.e.540"
+}, {
+   "element-6066-11e4-a52e-4f735466cecf": "f.DE4CB31DDBF4AAAC5011770682083859.d.457A5C747B2A25772356AEAE27194F38.e.541"
+}, {
+   "element-6066-11e4-a52e-4f735466cecf": "f.DE4CB31DDBF4AAAC5011770682083859.d.457A5C747B2A25772356AEAE27194F38.e.542"
+}, {
+   "element-6066-11e4-a52e-4f735466cecf": "f.DE4CB31DDBF4AAAC5011770682083859.d.457A5C747B2A25772356AEAE27194F38.e.543"
+}, {
+   "element-6066-11e4-a52e-4f735466cecf": "f.DE4CB31DDBF4AAAC5011770682083859.d.457A5C747B2A25772356AEAE27194F38.e.544"
+}, {
+   "element-6066-11e4-a52e-4f735466cecf": "f.DE4CB31DDBF4AAAC5011770682083859.d.457A5C747B2A25772356AEAE27194F38.e.545"
+}, {
+   "element-6066-11e4-a52e-4f735466cecf": "f.DE4CB31DDBF4AAAC5011770682083859.d.457A5C747B2A25772356AEAE27194F38.e.546"
+}, {
+   "element-6066-11e4-a52e-4f735466cecf": "f.DE4CB31DDBF4AAAC5011770682083859.d.457A5C747B2A25772356AEAE27194F38.e.547"
+}, {
+   "element-6066-11e4-a52e-4f735466cecf": "f.DE4CB31DDBF4AAAC5011770682083859.d.457A5C747B2A25772356AEAE27194F38.e.548"
+}, {
+   "element-6066-11e4-a52e-4f735466cecf": "f.DE4CB31DDBF4AAAC5011770682083859.d.457A5C747B2A25772356AEAE27194F38.e.549"
+}, {
+   "element-6066-11e4-a52e-4f735466cecf": "f.DE4CB31DDBF4AAAC5011770682083859.d.457A5C747B2A25772356AEAE27194F38.e.550"
+}, {
+   "element-6066-11e4-a52e-4f735466cecf": "f.DE4CB31DDBF4AAAC5011770682083859.d.457A5C747B2A25772356AEAE27194F38.e.551"
+}, {
+   "element-6066-11e4-a52e-4f735466cecf": "f.DE4CB31DDBF4AAAC5011770682083859.d.457A5C747B2A25772356AEAE27194F38.e.552"
+}, {
+   "element-6066-11e4-a52e-4f735466cecf": "f.DE4CB31DDBF4AAAC5011770682083859.d.457A5C747B2A25772356AEAE27194F38.e.553"
+}, "..." ]
+[1772995660.206][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND FindChildElement {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.457A5C747B2A25772356AEAE27194F38.e.535",
+   "using": "xpath",
+   "value": ".//div[@class='HQe8jr']"
+}
+[1772995660.206][INFO]: Waiting for pending navigations...
+[1772995660.207][INFO]: Done waiting for pending navigations. Status: ok
+[1772995660.222][INFO]: Waiting for pending navigations...
+[1772995660.223][INFO]: Done waiting for pending navigations. Status: ok
+[1772995660.223][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE FindChildElement {
+   "element-6066-11e4-a52e-4f735466cecf": "f.DE4CB31DDBF4AAAC5011770682083859.d.457A5C747B2A25772356AEAE27194F38.e.559"
+}
+[1772995660.230][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND FindChildElement {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.457A5C747B2A25772356AEAE27194F38.e.535",
+   "using": "xpath",
+   "value": ".//div[@class='RG5Slk']"
+}
+[1772995660.230][INFO]: Waiting for pending navigations...
+[1772995660.231][INFO]: Done waiting for pending navigations. Status: ok
+[1772995660.240][INFO]: Waiting for pending navigations...
+[1772995660.245][INFO]: Done waiting for pending navigations. Status: ok
+[1772995660.245][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE FindChildElement {
+   "element-6066-11e4-a52e-4f735466cecf": "f.DE4CB31DDBF4AAAC5011770682083859.d.457A5C747B2A25772356AEAE27194F38.e.560"
+}
+[1772995660.248][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND GetElementText {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.457A5C747B2A25772356AEAE27194F38.e.560"
+}
+[1772995660.248][INFO]: Waiting for pending navigations...
+[1772995660.249][INFO]: Done waiting for pending navigations. Status: ok
+[1772995660.256][INFO]: Waiting for pending navigations...
+[1772995660.256][INFO]: Done waiting for pending navigations. Status: ok
+[1772995660.256][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE GetElementText "Apple iPhone 16 (Black, 128 GB)"
+[1772995660.261][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND GetElementText {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.457A5C747B2A25772356AEAE27194F38.e.559"
+}
+[1772995660.262][INFO]: Waiting for pending navigations...
+[1772995660.263][INFO]: Done waiting for pending navigations. Status: ok
+[1772995660.270][INFO]: Waiting for pending navigations...
+[1772995660.271][INFO]: Done waiting for pending navigations. Status: ok
+[1772995660.271][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE GetElementText "7% off"
+[1772995660.275][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND FindChildElement {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.457A5C747B2A25772356AEAE27194F38.e.536",
+   "using": "xpath",
+   "value": ".//div[@class='HQe8jr']"
+}
+[1772995660.276][INFO]: Waiting for pending navigations...
+[1772995660.279][INFO]: Done waiting for pending navigations. Status: ok
+[1772995660.305][INFO]: Waiting for pending navigations...
+[1772995660.315][INFO]: Done waiting for pending navigations. Status: ok
+[1772995660.315][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE FindChildElement ERROR no such element: Unable to locate element: {"method":"xpath","selector":".//div[@class='HQe8jr']"}
+  (Session info: chrome=145.0.7632.160)
+[1772995660.352][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND FindChildElement {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.457A5C747B2A25772356AEAE27194F38.e.537",
+   "using": "xpath",
+   "value": ".//div[@class='HQe8jr']"
+}
+[1772995660.352][INFO]: Waiting for pending navigations...
+[1772995660.355][INFO]: Done waiting for pending navigations. Status: ok
+[1772995660.382][INFO]: Waiting for pending navigations...
+[1772995660.383][INFO]: Done waiting for pending navigations. Status: ok
+[1772995660.383][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE FindChildElement ERROR no such element: Unable to locate element: {"method":"xpath","selector":".//div[@class='HQe8jr']"}
+  (Session info: chrome=145.0.7632.160)
+[1772995660.388][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND FindChildElement {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.457A5C747B2A25772356AEAE27194F38.e.538",
+   "using": "xpath",
+   "value": ".//div[@class='HQe8jr']"
+}
+[1772995660.388][INFO]: Waiting for pending navigations...
+[1772995660.398][INFO]: Done waiting for pending navigations. Status: ok
+[1772995660.419][INFO]: Waiting for pending navigations...
+[1772995660.420][INFO]: Done waiting for pending navigations. Status: ok
+[1772995660.420][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE FindChildElement {
+   "element-6066-11e4-a52e-4f735466cecf": "f.DE4CB31DDBF4AAAC5011770682083859.d.457A5C747B2A25772356AEAE27194F38.e.561"
+}
+[1772995660.423][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND FindChildElement {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.457A5C747B2A25772356AEAE27194F38.e.538",
+   "using": "xpath",
+   "value": ".//div[@class='RG5Slk']"
+}
+[1772995660.423][INFO]: Waiting for pending navigations...
+[1772995660.426][INFO]: Done waiting for pending navigations. Status: ok
+[1772995660.435][INFO]: Waiting for pending navigations...
+[1772995660.436][INFO]: Done waiting for pending navigations. Status: ok
+[1772995660.436][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE FindChildElement {
+   "element-6066-11e4-a52e-4f735466cecf": "f.DE4CB31DDBF4AAAC5011770682083859.d.457A5C747B2A25772356AEAE27194F38.e.562"
+}
+[1772995660.439][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND GetElementText {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.457A5C747B2A25772356AEAE27194F38.e.562"
+}
+[1772995660.440][INFO]: Waiting for pending navigations...
+[1772995660.441][INFO]: Done waiting for pending navigations. Status: ok
+[1772995660.451][INFO]: Waiting for pending navigations...
+[1772995660.452][INFO]: Done waiting for pending navigations. Status: ok
+[1772995660.452][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE GetElementText "Apple iPhone 16 (Ultramarine, 128 GB)"
+[1772995660.454][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND GetElementText {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.457A5C747B2A25772356AEAE27194F38.e.561"
+}
+[1772995660.455][INFO]: Waiting for pending navigations...
+[1772995660.456][INFO]: Done waiting for pending navigations. Status: ok
+[1772995660.467][INFO]: Waiting for pending navigations...
+[1772995660.468][INFO]: Done waiting for pending navigations. Status: ok
+[1772995660.468][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE GetElementText "7% off"
+[1772995660.472][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND FindChildElement {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.457A5C747B2A25772356AEAE27194F38.e.539",
+   "using": "xpath",
+   "value": ".//div[@class='HQe8jr']"
+}
+[1772995660.472][INFO]: Waiting for pending navigations...
+[1772995660.473][INFO]: Done waiting for pending navigations. Status: ok
+[1772995660.488][INFO]: Waiting for pending navigations...
+[1772995660.489][INFO]: Done waiting for pending navigations. Status: ok
+[1772995660.489][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE FindChildElement ERROR no such element: Unable to locate element: {"method":"xpath","selector":".//div[@class='HQe8jr']"}
+  (Session info: chrome=145.0.7632.160)
+[1772995660.498][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND FindChildElement {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.457A5C747B2A25772356AEAE27194F38.e.540",
+   "using": "xpath",
+   "value": ".//div[@class='HQe8jr']"
+}
+[1772995660.498][INFO]: Waiting for pending navigations...
+[1772995660.500][INFO]: Done waiting for pending navigations. Status: ok
+[1772995660.514][INFO]: Waiting for pending navigations...
+[1772995660.516][INFO]: Done waiting for pending navigations. Status: ok
+[1772995660.516][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE FindChildElement ERROR no such element: Unable to locate element: {"method":"xpath","selector":".//div[@class='HQe8jr']"}
+  (Session info: chrome=145.0.7632.160)
+[1772995660.521][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND FindChildElement {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.457A5C747B2A25772356AEAE27194F38.e.541",
+   "using": "xpath",
+   "value": ".//div[@class='HQe8jr']"
+}
+[1772995660.521][INFO]: Waiting for pending navigations...
+[1772995660.522][INFO]: Done waiting for pending navigations. Status: ok
+[1772995660.536][INFO]: Waiting for pending navigations...
+[1772995660.537][INFO]: Done waiting for pending navigations. Status: ok
+[1772995660.537][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE FindChildElement {
+   "element-6066-11e4-a52e-4f735466cecf": "f.DE4CB31DDBF4AAAC5011770682083859.d.457A5C747B2A25772356AEAE27194F38.e.563"
+}
+[1772995660.542][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND FindChildElement {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.457A5C747B2A25772356AEAE27194F38.e.541",
+   "using": "xpath",
+   "value": ".//div[@class='RG5Slk']"
+}
+[1772995660.542][INFO]: Waiting for pending navigations...
+[1772995660.544][INFO]: Done waiting for pending navigations. Status: ok
+[1772995660.560][INFO]: Waiting for pending navigations...
+[1772995660.563][INFO]: Done waiting for pending navigations. Status: ok
+[1772995660.563][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE FindChildElement {
+   "element-6066-11e4-a52e-4f735466cecf": "f.DE4CB31DDBF4AAAC5011770682083859.d.457A5C747B2A25772356AEAE27194F38.e.564"
+}
+[1772995660.567][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND GetElementText {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.457A5C747B2A25772356AEAE27194F38.e.564"
+}
+[1772995660.567][INFO]: Waiting for pending navigations...
+[1772995660.568][INFO]: Done waiting for pending navigations. Status: ok
+[1772995660.586][INFO]: Waiting for pending navigations...
+[1772995660.588][INFO]: Done waiting for pending navigations. Status: ok
+[1772995660.588][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE GetElementText "Apple iPhone 16 (Teal, 128 GB)"
+[1772995660.594][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND GetElementText {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.457A5C747B2A25772356AEAE27194F38.e.563"
+}
+[1772995660.594][INFO]: Waiting for pending navigations...
+[1772995660.597][INFO]: Done waiting for pending navigations. Status: ok
+[1772995660.612][INFO]: Waiting for pending navigations...
+[1772995660.615][INFO]: Done waiting for pending navigations. Status: ok
+[1772995660.615][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE GetElementText "7% off"
+[1772995660.620][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND FindChildElement {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.457A5C747B2A25772356AEAE27194F38.e.542",
+   "using": "xpath",
+   "value": ".//div[@class='HQe8jr']"
+}
+[1772995660.620][INFO]: Waiting for pending navigations...
+[1772995660.622][INFO]: Done waiting for pending navigations. Status: ok
+[1772995660.640][INFO]: Waiting for pending navigations...
+[1772995660.646][INFO]: Done waiting for pending navigations. Status: ok
+[1772995660.646][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE FindChildElement {
+   "element-6066-11e4-a52e-4f735466cecf": "f.DE4CB31DDBF4AAAC5011770682083859.d.457A5C747B2A25772356AEAE27194F38.e.565"
+}
+[1772995660.651][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND FindChildElement {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.457A5C747B2A25772356AEAE27194F38.e.542",
+   "using": "xpath",
+   "value": ".//div[@class='RG5Slk']"
+}
+[1772995660.651][INFO]: Waiting for pending navigations...
+[1772995660.653][INFO]: Done waiting for pending navigations. Status: ok
+[1772995660.671][INFO]: Waiting for pending navigations...
+[1772995660.673][INFO]: Done waiting for pending navigations. Status: ok
+[1772995660.673][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE FindChildElement {
+   "element-6066-11e4-a52e-4f735466cecf": "f.DE4CB31DDBF4AAAC5011770682083859.d.457A5C747B2A25772356AEAE27194F38.e.566"
+}
+[1772995660.678][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND GetElementText {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.457A5C747B2A25772356AEAE27194F38.e.566"
+}
+[1772995660.678][INFO]: Waiting for pending navigations...
+[1772995660.680][INFO]: Done waiting for pending navigations. Status: ok
+[1772995660.693][INFO]: Waiting for pending navigations...
+[1772995660.695][INFO]: Done waiting for pending navigations. Status: ok
+[1772995660.695][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE GetElementText "Apple iPhone 16 (Teal, 256 GB)"
+[1772995660.698][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND GetElementText {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.457A5C747B2A25772356AEAE27194F38.e.565"
+}
+[1772995660.698][INFO]: Waiting for pending navigations...
+[1772995660.700][INFO]: Done waiting for pending navigations. Status: ok
+[1772995660.718][INFO]: Waiting for pending navigations...
+[1772995660.719][INFO]: Done waiting for pending navigations. Status: ok
+[1772995660.719][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE GetElementText "6% off"
+[1772995660.725][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND FindChildElement {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.457A5C747B2A25772356AEAE27194F38.e.543",
+   "using": "xpath",
+   "value": ".//div[@class='HQe8jr']"
+}
+[1772995660.725][INFO]: Waiting for pending navigations...
+[1772995660.728][INFO]: Done waiting for pending navigations. Status: ok
+[1772995660.745][INFO]: Waiting for pending navigations...
+[1772995660.747][INFO]: Done waiting for pending navigations. Status: ok
+[1772995660.747][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE FindChildElement ERROR no such element: Unable to locate element: {"method":"xpath","selector":".//div[@class='HQe8jr']"}
+  (Session info: chrome=145.0.7632.160)
+[1772995660.754][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND FindChildElement {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.457A5C747B2A25772356AEAE27194F38.e.544",
+   "using": "xpath",
+   "value": ".//div[@class='HQe8jr']"
+}
+[1772995660.754][INFO]: Waiting for pending navigations...
+[1772995660.755][INFO]: Done waiting for pending navigations. Status: ok
+[1772995660.767][INFO]: Waiting for pending navigations...
+[1772995660.769][INFO]: Done waiting for pending navigations. Status: ok
+[1772995660.769][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE FindChildElement {
+   "element-6066-11e4-a52e-4f735466cecf": "f.DE4CB31DDBF4AAAC5011770682083859.d.457A5C747B2A25772356AEAE27194F38.e.567"
+}
+[1772995660.773][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND FindChildElement {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.457A5C747B2A25772356AEAE27194F38.e.544",
+   "using": "xpath",
+   "value": ".//div[@class='RG5Slk']"
+}
+[1772995660.773][INFO]: Waiting for pending navigations...
+[1772995660.775][INFO]: Done waiting for pending navigations. Status: ok
+[1772995660.786][INFO]: Waiting for pending navigations...
+[1772995660.788][INFO]: Done waiting for pending navigations. Status: ok
+[1772995660.788][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE FindChildElement {
+   "element-6066-11e4-a52e-4f735466cecf": "f.DE4CB31DDBF4AAAC5011770682083859.d.457A5C747B2A25772356AEAE27194F38.e.568"
+}
+[1772995660.790][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND GetElementText {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.457A5C747B2A25772356AEAE27194F38.e.568"
+}
+[1772995660.790][INFO]: Waiting for pending navigations...
+[1772995660.795][INFO]: Done waiting for pending navigations. Status: ok
+[1772995660.807][INFO]: Waiting for pending navigations...
+[1772995660.811][INFO]: Done waiting for pending navigations. Status: ok
+[1772995660.811][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE GetElementText "Apple iPhone 16 (White, 128 GB)"
+[1772995660.816][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND GetElementText {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.457A5C747B2A25772356AEAE27194F38.e.567"
+}
+[1772995660.816][INFO]: Waiting for pending navigations...
+[1772995660.818][INFO]: Done waiting for pending navigations. Status: ok
+[1772995660.834][INFO]: Waiting for pending navigations...
+[1772995660.836][INFO]: Done waiting for pending navigations. Status: ok
+[1772995660.836][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE GetElementText "7% off"
+[1772995660.842][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND FindChildElement {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.457A5C747B2A25772356AEAE27194F38.e.545",
+   "using": "xpath",
+   "value": ".//div[@class='HQe8jr']"
+}
+[1772995660.842][INFO]: Waiting for pending navigations...
+[1772995660.844][INFO]: Done waiting for pending navigations. Status: ok
+[1772995660.859][INFO]: Waiting for pending navigations...
+[1772995660.862][INFO]: Done waiting for pending navigations. Status: ok
+[1772995660.862][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE FindChildElement {
+   "element-6066-11e4-a52e-4f735466cecf": "f.DE4CB31DDBF4AAAC5011770682083859.d.457A5C747B2A25772356AEAE27194F38.e.569"
+}
+[1772995660.866][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND FindChildElement {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.457A5C747B2A25772356AEAE27194F38.e.545",
+   "using": "xpath",
+   "value": ".//div[@class='RG5Slk']"
+}
+[1772995660.866][INFO]: Waiting for pending navigations...
+[1772995660.868][INFO]: Done waiting for pending navigations. Status: ok
+[1772995660.883][INFO]: Waiting for pending navigations...
+[1772995660.885][INFO]: Done waiting for pending navigations. Status: ok
+[1772995660.885][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE FindChildElement {
+   "element-6066-11e4-a52e-4f735466cecf": "f.DE4CB31DDBF4AAAC5011770682083859.d.457A5C747B2A25772356AEAE27194F38.e.570"
+}
+[1772995660.888][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND GetElementText {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.457A5C747B2A25772356AEAE27194F38.e.570"
+}
+[1772995660.888][INFO]: Waiting for pending navigations...
+[1772995660.890][INFO]: Done waiting for pending navigations. Status: ok
+[1772995660.906][INFO]: Waiting for pending navigations...
+[1772995660.907][INFO]: Done waiting for pending navigations. Status: ok
+[1772995660.907][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE GetElementText "Apple iPhone 16 (Black, 256 GB)"
+[1772995660.910][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND GetElementText {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.457A5C747B2A25772356AEAE27194F38.e.569"
+}
+[1772995660.911][INFO]: Waiting for pending navigations...
+[1772995660.913][INFO]: Done waiting for pending navigations. Status: ok
+[1772995660.927][INFO]: Waiting for pending navigations...
+[1772995660.928][INFO]: Done waiting for pending navigations. Status: ok
+[1772995660.928][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE GetElementText "6% off"
+[1772995660.933][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND FindChildElement {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.457A5C747B2A25772356AEAE27194F38.e.546",
+   "using": "xpath",
+   "value": ".//div[@class='HQe8jr']"
+}
+[1772995660.933][INFO]: Waiting for pending navigations...
+[1772995660.935][INFO]: Done waiting for pending navigations. Status: ok
+[1772995660.947][INFO]: Waiting for pending navigations...
+[1772995660.949][INFO]: Done waiting for pending navigations. Status: ok
+[1772995660.949][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE FindChildElement ERROR no such element: Unable to locate element: {"method":"xpath","selector":".//div[@class='HQe8jr']"}
+  (Session info: chrome=145.0.7632.160)
+[1772995660.955][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND FindChildElement {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.457A5C747B2A25772356AEAE27194F38.e.547",
+   "using": "xpath",
+   "value": ".//div[@class='HQe8jr']"
+}
+[1772995660.955][INFO]: Waiting for pending navigations...
+[1772995660.957][INFO]: Done waiting for pending navigations. Status: ok
+[1772995660.972][INFO]: Waiting for pending navigations...
+[1772995660.974][INFO]: Done waiting for pending navigations. Status: ok
+[1772995660.974][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE FindChildElement ERROR no such element: Unable to locate element: {"method":"xpath","selector":".//div[@class='HQe8jr']"}
+  (Session info: chrome=145.0.7632.160)
+[1772995660.980][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND FindChildElement {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.457A5C747B2A25772356AEAE27194F38.e.548",
+   "using": "xpath",
+   "value": ".//div[@class='HQe8jr']"
+}
+[1772995660.980][INFO]: Waiting for pending navigations...
+[1772995660.981][INFO]: Done waiting for pending navigations. Status: ok
+[1772995660.989][INFO]: Waiting for pending navigations...
+[1772995660.991][INFO]: Done waiting for pending navigations. Status: ok
+[1772995660.991][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE FindChildElement {
+   "element-6066-11e4-a52e-4f735466cecf": "f.DE4CB31DDBF4AAAC5011770682083859.d.457A5C747B2A25772356AEAE27194F38.e.571"
+}
+[1772995660.998][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND FindChildElement {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.457A5C747B2A25772356AEAE27194F38.e.548",
+   "using": "xpath",
+   "value": ".//div[@class='RG5Slk']"
+}
+[1772995660.998][INFO]: Waiting for pending navigations...
+[1772995660.999][INFO]: Done waiting for pending navigations. Status: ok
+[1772995661.007][INFO]: Waiting for pending navigations...
+[1772995661.011][INFO]: Done waiting for pending navigations. Status: ok
+[1772995661.012][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE FindChildElement {
+   "element-6066-11e4-a52e-4f735466cecf": "f.DE4CB31DDBF4AAAC5011770682083859.d.457A5C747B2A25772356AEAE27194F38.e.572"
+}
+[1772995661.014][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND GetElementText {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.457A5C747B2A25772356AEAE27194F38.e.572"
+}
+[1772995661.015][INFO]: Waiting for pending navigations...
+[1772995661.016][INFO]: Done waiting for pending navigations. Status: ok
+[1772995661.024][INFO]: Waiting for pending navigations...
+[1772995661.027][INFO]: Done waiting for pending navigations. Status: ok
+[1772995661.027][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE GetElementText "Apple iPhone 15 (Black, 128 GB)"
+[1772995661.030][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND GetElementText {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.457A5C747B2A25772356AEAE27194F38.e.571"
+}
+[1772995661.030][INFO]: Waiting for pending navigations...
+[1772995661.031][INFO]: Done waiting for pending navigations. Status: ok
+[1772995661.038][INFO]: Waiting for pending navigations...
+[1772995661.039][INFO]: Done waiting for pending navigations. Status: ok
+[1772995661.039][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE GetElementText "8% off"
+[1772995661.042][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND FindChildElement {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.457A5C747B2A25772356AEAE27194F38.e.549",
+   "using": "xpath",
+   "value": ".//div[@class='HQe8jr']"
+}
+[1772995661.042][INFO]: Waiting for pending navigations...
+[1772995661.044][INFO]: Done waiting for pending navigations. Status: ok
+[1772995661.054][INFO]: Waiting for pending navigations...
+[1772995661.055][INFO]: Done waiting for pending navigations. Status: ok
+[1772995661.055][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE FindChildElement {
+   "element-6066-11e4-a52e-4f735466cecf": "f.DE4CB31DDBF4AAAC5011770682083859.d.457A5C747B2A25772356AEAE27194F38.e.573"
+}
+[1772995661.060][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND FindChildElement {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.457A5C747B2A25772356AEAE27194F38.e.549",
+   "using": "xpath",
+   "value": ".//div[@class='RG5Slk']"
+}
+[1772995661.060][INFO]: Waiting for pending navigations...
+[1772995661.061][INFO]: Done waiting for pending navigations. Status: ok
+[1772995661.072][INFO]: Waiting for pending navigations...
+[1772995661.073][INFO]: Done waiting for pending navigations. Status: ok
+[1772995661.073][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE FindChildElement {
+   "element-6066-11e4-a52e-4f735466cecf": "f.DE4CB31DDBF4AAAC5011770682083859.d.457A5C747B2A25772356AEAE27194F38.e.574"
+}
+[1772995661.077][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND GetElementText {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.457A5C747B2A25772356AEAE27194F38.e.574"
+}
+[1772995661.077][INFO]: Waiting for pending navigations...
+[1772995661.079][INFO]: Done waiting for pending navigations. Status: ok
+[1772995661.090][INFO]: Waiting for pending navigations...
+[1772995661.092][INFO]: Done waiting for pending navigations. Status: ok
+[1772995661.092][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE GetElementText "Apple iPhone 16 (White, 256 GB)"
+[1772995661.097][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND GetElementText {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.457A5C747B2A25772356AEAE27194F38.e.573"
+}
+[1772995661.097][INFO]: Waiting for pending navigations...
+[1772995661.099][INFO]: Done waiting for pending navigations. Status: ok
+[1772995661.107][INFO]: Waiting for pending navigations...
+[1772995661.111][INFO]: Done waiting for pending navigations. Status: ok
+[1772995661.111][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE GetElementText "6% off"
+[1772995661.115][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND FindChildElement {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.457A5C747B2A25772356AEAE27194F38.e.550",
+   "using": "xpath",
+   "value": ".//div[@class='HQe8jr']"
+}
+[1772995661.115][INFO]: Waiting for pending navigations...
+[1772995661.117][INFO]: Done waiting for pending navigations. Status: ok
+[1772995661.133][INFO]: Waiting for pending navigations...
+[1772995661.134][INFO]: Done waiting for pending navigations. Status: ok
+[1772995661.134][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE FindChildElement ERROR no such element: Unable to locate element: {"method":"xpath","selector":".//div[@class='HQe8jr']"}
+  (Session info: chrome=145.0.7632.160)
+[1772995661.139][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND FindChildElement {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.457A5C747B2A25772356AEAE27194F38.e.551",
+   "using": "xpath",
+   "value": ".//div[@class='HQe8jr']"
+}
+[1772995661.139][INFO]: Waiting for pending navigations...
+[1772995661.140][INFO]: Done waiting for pending navigations. Status: ok
+[1772995661.155][INFO]: Waiting for pending navigations...
+[1772995661.155][INFO]: Done waiting for pending navigations. Status: ok
+[1772995661.155][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE FindChildElement ERROR no such element: Unable to locate element: {"method":"xpath","selector":".//div[@class='HQe8jr']"}
+  (Session info: chrome=145.0.7632.160)
+[1772995661.164][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND FindChildElement {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.457A5C747B2A25772356AEAE27194F38.e.552",
+   "using": "xpath",
+   "value": ".//div[@class='HQe8jr']"
+}
+[1772995661.164][INFO]: Waiting for pending navigations...
+[1772995661.166][INFO]: Done waiting for pending navigations. Status: ok
+[1772995661.174][INFO]: Waiting for pending navigations...
+[1772995661.177][INFO]: Done waiting for pending navigations. Status: ok
+[1772995661.177][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE FindChildElement {
+   "element-6066-11e4-a52e-4f735466cecf": "f.DE4CB31DDBF4AAAC5011770682083859.d.457A5C747B2A25772356AEAE27194F38.e.575"
+}
+[1772995661.182][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND FindChildElement {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.457A5C747B2A25772356AEAE27194F38.e.552",
+   "using": "xpath",
+   "value": ".//div[@class='RG5Slk']"
+}
+[1772995661.182][INFO]: Waiting for pending navigations...
+[1772995661.183][INFO]: Done waiting for pending navigations. Status: ok
+[1772995661.190][INFO]: Waiting for pending navigations...
+[1772995661.195][INFO]: Done waiting for pending navigations. Status: ok
+[1772995661.195][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE FindChildElement {
+   "element-6066-11e4-a52e-4f735466cecf": "f.DE4CB31DDBF4AAAC5011770682083859.d.457A5C747B2A25772356AEAE27194F38.e.576"
+}
+[1772995661.198][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND GetElementText {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.457A5C747B2A25772356AEAE27194F38.e.576"
+}
+[1772995661.198][INFO]: Waiting for pending navigations...
+[1772995661.199][INFO]: Done waiting for pending navigations. Status: ok
+[1772995661.208][INFO]: Waiting for pending navigations...
+[1772995661.210][INFO]: Done waiting for pending navigations. Status: ok
+[1772995661.211][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE GetElementText "Apple iPhone 16 (Pink, 128 GB)"
+[1772995661.214][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND GetElementText {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.457A5C747B2A25772356AEAE27194F38.e.575"
+}
+[1772995661.214][INFO]: Waiting for pending navigations...
+[1772995661.215][INFO]: Done waiting for pending navigations. Status: ok
+[1772995661.224][INFO]: Waiting for pending navigations...
+[1772995661.228][INFO]: Done waiting for pending navigations. Status: ok
+[1772995661.228][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE GetElementText "7% off"
+[1772995661.231][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND FindChildElement {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.457A5C747B2A25772356AEAE27194F38.e.553",
+   "using": "xpath",
+   "value": ".//div[@class='HQe8jr']"
+}
+[1772995661.231][INFO]: Waiting for pending navigations...
+[1772995661.232][INFO]: Done waiting for pending navigations. Status: ok
+[1772995661.239][INFO]: Waiting for pending navigations...
+[1772995661.240][INFO]: Done waiting for pending navigations. Status: ok
+[1772995661.240][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE FindChildElement ERROR no such element: Unable to locate element: {"method":"xpath","selector":".//div[@class='HQe8jr']"}
+  (Session info: chrome=145.0.7632.160)
+[1772995661.246][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND FindChildElement {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.457A5C747B2A25772356AEAE27194F38.e.554",
+   "using": "xpath",
+   "value": ".//div[@class='HQe8jr']"
+}
+[1772995661.246][INFO]: Waiting for pending navigations...
+[1772995661.247][INFO]: Done waiting for pending navigations. Status: ok
+[1772995661.255][INFO]: Waiting for pending navigations...
+[1772995661.256][INFO]: Done waiting for pending navigations. Status: ok
+[1772995661.256][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE FindChildElement {
+   "element-6066-11e4-a52e-4f735466cecf": "f.DE4CB31DDBF4AAAC5011770682083859.d.457A5C747B2A25772356AEAE27194F38.e.577"
+}
+[1772995661.263][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND FindChildElement {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.457A5C747B2A25772356AEAE27194F38.e.554",
+   "using": "xpath",
+   "value": ".//div[@class='RG5Slk']"
+}
+[1772995661.263][INFO]: Waiting for pending navigations...
+[1772995661.265][INFO]: Done waiting for pending navigations. Status: ok
+[1772995661.277][INFO]: Waiting for pending navigations...
+[1772995661.278][INFO]: Done waiting for pending navigations. Status: ok
+[1772995661.278][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE FindChildElement {
+   "element-6066-11e4-a52e-4f735466cecf": "f.DE4CB31DDBF4AAAC5011770682083859.d.457A5C747B2A25772356AEAE27194F38.e.578"
+}
+[1772995661.282][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND GetElementText {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.457A5C747B2A25772356AEAE27194F38.e.578"
+}
+[1772995661.282][INFO]: Waiting for pending navigations...
+[1772995661.285][INFO]: Done waiting for pending navigations. Status: ok
+[1772995661.298][INFO]: Waiting for pending navigations...
+[1772995661.300][INFO]: Done waiting for pending navigations. Status: ok
+[1772995661.300][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE GetElementText "Apple iPhone 16 (Ultramarine, 256 GB)"
+[1772995661.303][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND GetElementText {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.457A5C747B2A25772356AEAE27194F38.e.577"
+}
+[1772995661.303][INFO]: Waiting for pending navigations...
+[1772995661.306][INFO]: Done waiting for pending navigations. Status: ok
+[1772995661.321][INFO]: Waiting for pending navigations...
+[1772995661.323][INFO]: Done waiting for pending navigations. Status: ok
+[1772995661.323][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE GetElementText "6% off"
+[1772995661.330][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND FindChildElement {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.457A5C747B2A25772356AEAE27194F38.e.555",
+   "using": "xpath",
+   "value": ".//div[@class='HQe8jr']"
+}
+[1772995661.330][INFO]: Waiting for pending navigations...
+[1772995661.331][INFO]: Done waiting for pending navigations. Status: ok
+[1772995661.345][INFO]: Waiting for pending navigations...
+[1772995661.346][INFO]: Done waiting for pending navigations. Status: ok
+[1772995661.346][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE FindChildElement ERROR no such element: Unable to locate element: {"method":"xpath","selector":".//div[@class='HQe8jr']"}
+  (Session info: chrome=145.0.7632.160)
+[1772995661.353][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND FindChildElement {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.457A5C747B2A25772356AEAE27194F38.e.556",
+   "using": "xpath",
+   "value": ".//div[@class='HQe8jr']"
+}
+[1772995661.353][INFO]: Waiting for pending navigations...
+[1772995661.354][INFO]: Done waiting for pending navigations. Status: ok
+[1772995661.370][INFO]: Waiting for pending navigations...
+[1772995661.372][INFO]: Done waiting for pending navigations. Status: ok
+[1772995661.372][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE FindChildElement {
+   "element-6066-11e4-a52e-4f735466cecf": "f.DE4CB31DDBF4AAAC5011770682083859.d.457A5C747B2A25772356AEAE27194F38.e.579"
+}
+[1772995661.380][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND FindChildElement {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.457A5C747B2A25772356AEAE27194F38.e.556",
+   "using": "xpath",
+   "value": ".//div[@class='RG5Slk']"
+}
+[1772995661.380][INFO]: Waiting for pending navigations...
+[1772995661.382][INFO]: Done waiting for pending navigations. Status: ok
+[1772995661.395][INFO]: Waiting for pending navigations...
+[1772995661.397][INFO]: Done waiting for pending navigations. Status: ok
+[1772995661.397][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE FindChildElement {
+   "element-6066-11e4-a52e-4f735466cecf": "f.DE4CB31DDBF4AAAC5011770682083859.d.457A5C747B2A25772356AEAE27194F38.e.580"
+}
+[1772995661.400][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND GetElementText {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.457A5C747B2A25772356AEAE27194F38.e.580"
+}
+[1772995661.400][INFO]: Waiting for pending navigations...
+[1772995661.402][INFO]: Done waiting for pending navigations. Status: ok
+[1772995661.416][INFO]: Waiting for pending navigations...
+[1772995661.417][INFO]: Done waiting for pending navigations. Status: ok
+[1772995661.417][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE GetElementText "Apple iPhone Air (Sky Blue, 256 GB)"
+[1772995661.421][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND GetElementText {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.457A5C747B2A25772356AEAE27194F38.e.579"
+}
+[1772995661.421][INFO]: Waiting for pending navigations...
+[1772995661.423][INFO]: Done waiting for pending navigations. Status: ok
+[1772995661.438][INFO]: Waiting for pending navigations...
+[1772995661.439][INFO]: Done waiting for pending navigations. Status: ok
+[1772995661.439][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE GetElementText "16% off"
+[1772995661.445][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND FindChildElement {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.457A5C747B2A25772356AEAE27194F38.e.557",
+   "using": "xpath",
+   "value": ".//div[@class='HQe8jr']"
+}
+[1772995661.445][INFO]: Waiting for pending navigations...
+[1772995661.447][INFO]: Done waiting for pending navigations. Status: ok
+[1772995661.456][INFO]: Waiting for pending navigations...
+[1772995661.468][INFO]: Done waiting for pending navigations. Status: ok
+[1772995661.468][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE FindChildElement {
+   "element-6066-11e4-a52e-4f735466cecf": "f.DE4CB31DDBF4AAAC5011770682083859.d.457A5C747B2A25772356AEAE27194F38.e.581"
+}
+[1772995661.473][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND FindChildElement {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.457A5C747B2A25772356AEAE27194F38.e.557",
+   "using": "xpath",
+   "value": ".//div[@class='RG5Slk']"
+}
+[1772995661.473][INFO]: Waiting for pending navigations...
+[1772995661.475][INFO]: Done waiting for pending navigations. Status: ok
+[1772995661.493][INFO]: Waiting for pending navigations...
+[1772995661.496][INFO]: Done waiting for pending navigations. Status: ok
+[1772995661.496][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE FindChildElement {
+   "element-6066-11e4-a52e-4f735466cecf": "f.DE4CB31DDBF4AAAC5011770682083859.d.457A5C747B2A25772356AEAE27194F38.e.582"
+}
+[1772995661.499][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND GetElementText {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.457A5C747B2A25772356AEAE27194F38.e.582"
+}
+[1772995661.499][INFO]: Waiting for pending navigations...
+[1772995661.501][INFO]: Done waiting for pending navigations. Status: ok
+[1772995661.516][INFO]: Waiting for pending navigations...
+[1772995661.518][INFO]: Done waiting for pending navigations. Status: ok
+[1772995661.518][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE GetElementText "Apple iPhone 16 Plus (Pink, 256 GB)"
+[1772995661.521][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND GetElementText {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.457A5C747B2A25772356AEAE27194F38.e.581"
+}
+[1772995661.521][INFO]: Waiting for pending navigations...
+[1772995661.523][INFO]: Done waiting for pending navigations. Status: ok
+[1772995661.537][INFO]: Waiting for pending navigations...
+[1772995661.538][INFO]: Done waiting for pending navigations. Status: ok
+[1772995661.539][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE GetElementText "5% off"
+[1772995661.545][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND FindChildElement {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.457A5C747B2A25772356AEAE27194F38.e.558",
+   "using": "xpath",
+   "value": ".//div[@class='HQe8jr']"
+}
+[1772995661.545][INFO]: Waiting for pending navigations...
+[1772995661.546][INFO]: Done waiting for pending navigations. Status: ok
+[1772995661.563][INFO]: Waiting for pending navigations...
+[1772995661.565][INFO]: Done waiting for pending navigations. Status: ok
+[1772995661.565][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE FindChildElement ERROR no such element: Unable to locate element: {"method":"xpath","selector":".//div[@class='HQe8jr']"}
+  (Session info: chrome=145.0.7632.160)
+[1772995661.575][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND Navigate {
+   "url": "https://www.flipkart.com"
+}
+[1772995661.575][INFO]: Waiting for pending navigations...
+[1772995661.580][INFO]: Done waiting for pending navigations. Status: ok
+[1772995662.305][INFO]: Waiting for pending navigations...
+[1772995663.332][INFO]: Done waiting for pending navigations. Status: ok
+[1772995663.332][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE Navigate
+[1772995666.344][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND FindElement {
+   "using": "css selector",
+   "value": "*[name='q']"
+}
+[1772995666.347][INFO]: Waiting for pending navigations...
+[1772995666.349][INFO]: Done waiting for pending navigations. Status: ok
+[1772995666.359][INFO]: Waiting for pending navigations...
+[1772995666.361][INFO]: Done waiting for pending navigations. Status: ok
+[1772995666.361][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE FindElement {
+   "element-6066-11e4-a52e-4f735466cecf": "f.DE4CB31DDBF4AAAC5011770682083859.d.B945BA76C711400C780DF3C7F7CC6047.e.635"
+}
+[1772995666.364][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND ClearElement {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.B945BA76C711400C780DF3C7F7CC6047.e.635"
+}
+[1772995666.364][INFO]: Waiting for pending navigations...
+[1772995666.365][INFO]: Done waiting for pending navigations. Status: ok
+[1772995666.410][INFO]: Waiting for pending navigations...
+[1772995666.411][INFO]: Done waiting for pending navigations. Status: ok
+[1772995666.412][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE ClearElement
+[1772995666.416][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND TypeElement {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.B945BA76C711400C780DF3C7F7CC6047.e.635",
+   "text": "Coffee Mug",
+   "value": [ "C", "o", "f", "f", "e", "e", " ", "M", "u", "g" ]
+}
+[1772995666.416][INFO]: Waiting for pending navigations...
+[1772995666.417][INFO]: Done waiting for pending navigations. Status: ok
+[1772995666.517][INFO]: Waiting for pending navigations...
+[1772995666.522][INFO]: Done waiting for pending navigations. Status: ok
+[1772995666.523][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE TypeElement
+[1772995666.528][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND ExecuteScript {
+   "args": [ {
+      "element-6066-11e4-a52e-4f735466cecf": "f.DE4CB31DDBF4AAAC5011770682083859.d.B945BA76C711400C780DF3C7F7CC6047.e.635"
+   } ],
+   "script": "/* submitForm */var form = arguments[0];\nwhile (form.nodeName != \"FORM\" && form.parentNode) {\n  form = form.parentNode;\n}\nif (!form) { throw Error('Unable to find containing form element'); }\nif (!form.ownerDocument) { throw Error('Unable to find owning document'); }\nvar e = form.ownerDocument.createEvent('Event');\ne.initEvent('submit', true, true);\nif (form.dispatchEvent(e)) { HTMLFormElement.prototype.submit.call(form) }\n"
+}
+[1772995666.528][INFO]: Waiting for pending navigations...
+[1772995666.529][INFO]: Done waiting for pending navigations. Status: ok
+[1772995666.547][INFO]: Waiting for pending navigations...
+[1772995668.364][INFO]: Done waiting for pending navigations. Status: ok
+[1772995668.364][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE ExecuteScript null
+[1772995671.376][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND FindElement {
+   "using": "xpath",
+   "value": "//div[@class='RGLWAk']"
+}
+[1772995671.376][INFO]: Waiting for pending navigations...
+[1772995671.379][INFO]: Done waiting for pending navigations. Status: ok
+[1772995671.399][INFO]: Waiting for pending navigations...
+[1772995671.402][INFO]: Done waiting for pending navigations. Status: ok
+[1772995671.402][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE FindElement {
+   "element-6066-11e4-a52e-4f735466cecf": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.720"
+}
+[1772995671.407][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND FindElement {
+   "using": "xpath",
+   "value": "//div[@class='buvtMR' and text()='4â˜… & above']/preceding-sibling::div[@class='ybaCDx']"
+}
+[1772995671.407][INFO]: Waiting for pending navigations...
+[1772995671.409][INFO]: Done waiting for pending navigations. Status: ok
+[1772995671.431][INFO]: Waiting for pending navigations...
+[1772995671.433][INFO]: Done waiting for pending navigations. Status: ok
+[1772995671.433][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE FindElement ERROR no such element: Unable to locate element: {"method":"xpath","selector":"//div[@class='buvtMR' and text()='4â˜… & above']/preceding-sibling::div[@class='ybaCDx']"}
+  (Session info: chrome=145.0.7632.160)
+[1772995674.446][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND FindElements {
+   "using": "xpath",
+   "value": "//div[@class='RGLWAk']"
+}
+[1772995674.446][INFO]: Waiting for pending navigations...
+[1772995674.448][INFO]: Done waiting for pending navigations. Status: ok
+[1772995674.481][INFO]: Waiting for pending navigations...
+[1772995674.484][INFO]: Done waiting for pending navigations. Status: ok
+[1772995674.484][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE FindElements [ {
+   "element-6066-11e4-a52e-4f735466cecf": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.720"
+}, {
+   "element-6066-11e4-a52e-4f735466cecf": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.719"
+}, {
+   "element-6066-11e4-a52e-4f735466cecf": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.721"
+}, {
+   "element-6066-11e4-a52e-4f735466cecf": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.722"
+}, {
+   "element-6066-11e4-a52e-4f735466cecf": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.723"
+}, {
+   "element-6066-11e4-a52e-4f735466cecf": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.724"
+}, {
+   "element-6066-11e4-a52e-4f735466cecf": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.725"
+}, {
+   "element-6066-11e4-a52e-4f735466cecf": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.726"
+}, {
+   "element-6066-11e4-a52e-4f735466cecf": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.727"
+}, {
+   "element-6066-11e4-a52e-4f735466cecf": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.728"
+}, {
+   "element-6066-11e4-a52e-4f735466cecf": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.729"
+}, {
+   "element-6066-11e4-a52e-4f735466cecf": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.730"
+}, {
+   "element-6066-11e4-a52e-4f735466cecf": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.731"
+}, {
+   "element-6066-11e4-a52e-4f735466cecf": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.732"
+}, {
+   "element-6066-11e4-a52e-4f735466cecf": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.733"
+}, {
+   "element-6066-11e4-a52e-4f735466cecf": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.734"
+}, {
+   "element-6066-11e4-a52e-4f735466cecf": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.735"
+}, {
+   "element-6066-11e4-a52e-4f735466cecf": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.736"
+}, {
+   "element-6066-11e4-a52e-4f735466cecf": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.737"
+}, "..." ]
+[1772995674.491][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND FindChildElement {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.720",
+   "using": "xpath",
+   "value": ".//a[@class='pIpigb']"
+}
+[1772995674.491][INFO]: Waiting for pending navigations...
+[1772995674.494][INFO]: Done waiting for pending navigations. Status: ok
+[1772995674.514][INFO]: Waiting for pending navigations...
+[1772995674.516][INFO]: Done waiting for pending navigations. Status: ok
+[1772995674.516][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE FindChildElement {
+   "element-6066-11e4-a52e-4f735466cecf": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.759"
+}
+[1772995674.520][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND FindChildElement {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.720",
+   "using": "xpath",
+   "value": ".//img[@class='UCc1lI']"
+}
+[1772995674.520][INFO]: Waiting for pending navigations...
+[1772995674.522][INFO]: Done waiting for pending navigations. Status: ok
+[1772995674.543][INFO]: Waiting for pending navigations...
+[1772995674.547][INFO]: Done waiting for pending navigations. Status: ok
+[1772995674.547][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE FindChildElement {
+   "element-6066-11e4-a52e-4f735466cecf": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.760"
+}
+[1772995674.553][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND FindChildElement {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.720",
+   "using": "xpath",
+   "value": ".//span[@class='Wphh3N']"
+}
+[1772995674.554][INFO]: Waiting for pending navigations...
+[1772995674.556][INFO]: Done waiting for pending navigations. Status: ok
+[1772995674.576][INFO]: Waiting for pending navigations...
+[1772995674.578][INFO]: Done waiting for pending navigations. Status: ok
+[1772995674.578][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE FindChildElement ERROR no such element: Unable to locate element: {"method":"xpath","selector":".//span[@class='Wphh3N']"}
+  (Session info: chrome=145.0.7632.160)
+[1772995674.582][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND FindChildElement {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.719",
+   "using": "xpath",
+   "value": ".//a[@class='pIpigb']"
+}
+[1772995674.582][INFO]: Waiting for pending navigations...
+[1772995674.584][INFO]: Done waiting for pending navigations. Status: ok
+[1772995674.597][INFO]: Waiting for pending navigations...
+[1772995674.598][INFO]: Done waiting for pending navigations. Status: ok
+[1772995674.598][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE FindChildElement {
+   "element-6066-11e4-a52e-4f735466cecf": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.761"
+}
+[1772995674.603][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND FindChildElement {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.719",
+   "using": "xpath",
+   "value": ".//img[@class='UCc1lI']"
+}
+[1772995674.603][INFO]: Waiting for pending navigations...
+[1772995674.605][INFO]: Done waiting for pending navigations. Status: ok
+[1772995674.616][INFO]: Waiting for pending navigations...
+[1772995674.618][INFO]: Done waiting for pending navigations. Status: ok
+[1772995674.618][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE FindChildElement {
+   "element-6066-11e4-a52e-4f735466cecf": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.718"
+}
+[1772995674.621][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND FindChildElement {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.719",
+   "using": "xpath",
+   "value": ".//span[@class='Wphh3N']"
+}
+[1772995674.621][INFO]: Waiting for pending navigations...
+[1772995674.623][INFO]: Done waiting for pending navigations. Status: ok
+[1772995674.636][INFO]: Waiting for pending navigations...
+[1772995674.637][INFO]: Done waiting for pending navigations. Status: ok
+[1772995674.637][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE FindChildElement ERROR no such element: Unable to locate element: {"method":"xpath","selector":".//span[@class='Wphh3N']"}
+  (Session info: chrome=145.0.7632.160)
+[1772995674.644][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND FindChildElement {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.721",
+   "using": "xpath",
+   "value": ".//a[@class='pIpigb']"
+}
+[1772995674.644][INFO]: Waiting for pending navigations...
+[1772995674.645][INFO]: Done waiting for pending navigations. Status: ok
+[1772995674.655][INFO]: Waiting for pending navigations...
+[1772995674.657][INFO]: Done waiting for pending navigations. Status: ok
+[1772995674.657][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE FindChildElement {
+   "element-6066-11e4-a52e-4f735466cecf": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.762"
+}
+[1772995674.661][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND FindChildElement {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.721",
+   "using": "xpath",
+   "value": ".//img[@class='UCc1lI']"
+}
+[1772995674.661][INFO]: Waiting for pending navigations...
+[1772995674.663][INFO]: Done waiting for pending navigations. Status: ok
+[1772995674.672][INFO]: Waiting for pending navigations...
+[1772995674.674][INFO]: Done waiting for pending navigations. Status: ok
+[1772995674.674][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE FindChildElement {
+   "element-6066-11e4-a52e-4f735466cecf": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.763"
+}
+[1772995674.677][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND FindChildElement {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.721",
+   "using": "xpath",
+   "value": ".//span[@class='Wphh3N']"
+}
+[1772995674.677][INFO]: Waiting for pending navigations...
+[1772995674.678][INFO]: Done waiting for pending navigations. Status: ok
+[1772995674.687][INFO]: Waiting for pending navigations...
+[1772995674.689][INFO]: Done waiting for pending navigations. Status: ok
+[1772995674.689][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE FindChildElement ERROR no such element: Unable to locate element: {"method":"xpath","selector":".//span[@class='Wphh3N']"}
+  (Session info: chrome=145.0.7632.160)
+[1772995674.694][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND FindChildElement {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.722",
+   "using": "xpath",
+   "value": ".//a[@class='pIpigb']"
+}
+[1772995674.694][INFO]: Waiting for pending navigations...
+[1772995674.696][INFO]: Done waiting for pending navigations. Status: ok
+[1772995674.708][INFO]: Waiting for pending navigations...
+[1772995674.709][INFO]: Done waiting for pending navigations. Status: ok
+[1772995674.709][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE FindChildElement {
+   "element-6066-11e4-a52e-4f735466cecf": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.764"
+}
+[1772995674.713][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND FindChildElement {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.722",
+   "using": "xpath",
+   "value": ".//img[@class='UCc1lI']"
+}
+[1772995674.713][INFO]: Waiting for pending navigations...
+[1772995674.715][INFO]: Done waiting for pending navigations. Status: ok
+[1772995674.726][INFO]: Waiting for pending navigations...
+[1772995674.728][INFO]: Done waiting for pending navigations. Status: ok
+[1772995674.728][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE FindChildElement {
+   "element-6066-11e4-a52e-4f735466cecf": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.765"
+}
+[1772995674.731][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND FindChildElement {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.722",
+   "using": "xpath",
+   "value": ".//span[@class='Wphh3N']"
+}
+[1772995674.731][INFO]: Waiting for pending navigations...
+[1772995674.733][INFO]: Done waiting for pending navigations. Status: ok
+[1772995674.746][INFO]: Waiting for pending navigations...
+[1772995674.747][INFO]: Done waiting for pending navigations. Status: ok
+[1772995674.747][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE FindChildElement ERROR no such element: Unable to locate element: {"method":"xpath","selector":".//span[@class='Wphh3N']"}
+  (Session info: chrome=145.0.7632.160)
+[1772995674.753][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND FindChildElement {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.723",
+   "using": "xpath",
+   "value": ".//a[@class='pIpigb']"
+}
+[1772995674.753][INFO]: Waiting for pending navigations...
+[1772995674.754][INFO]: Done waiting for pending navigations. Status: ok
+[1772995674.770][INFO]: Waiting for pending navigations...
+[1772995674.771][INFO]: Done waiting for pending navigations. Status: ok
+[1772995674.772][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE FindChildElement {
+   "element-6066-11e4-a52e-4f735466cecf": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.766"
+}
+[1772995674.776][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND FindChildElement {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.723",
+   "using": "xpath",
+   "value": ".//img[@class='UCc1lI']"
+}
+[1772995674.776][INFO]: Waiting for pending navigations...
+[1772995674.778][INFO]: Done waiting for pending navigations. Status: ok
+[1772995674.794][INFO]: Waiting for pending navigations...
+[1772995674.796][INFO]: Done waiting for pending navigations. Status: ok
+[1772995674.796][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE FindChildElement {
+   "element-6066-11e4-a52e-4f735466cecf": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.767"
+}
+[1772995674.801][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND FindChildElement {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.723",
+   "using": "xpath",
+   "value": ".//span[@class='Wphh3N']"
+}
+[1772995674.801][INFO]: Waiting for pending navigations...
+[1772995674.803][INFO]: Done waiting for pending navigations. Status: ok
+[1772995674.821][INFO]: Waiting for pending navigations...
+[1772995674.823][INFO]: Done waiting for pending navigations. Status: ok
+[1772995674.823][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE FindChildElement ERROR no such element: Unable to locate element: {"method":"xpath","selector":".//span[@class='Wphh3N']"}
+  (Session info: chrome=145.0.7632.160)
+[1772995674.830][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND FindChildElement {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.724",
+   "using": "xpath",
+   "value": ".//a[@class='pIpigb']"
+}
+[1772995674.830][INFO]: Waiting for pending navigations...
+[1772995674.831][INFO]: Done waiting for pending navigations. Status: ok
+[1772995674.848][INFO]: Waiting for pending navigations...
+[1772995674.849][INFO]: Done waiting for pending navigations. Status: ok
+[1772995674.849][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE FindChildElement {
+   "element-6066-11e4-a52e-4f735466cecf": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.768"
+}
+[1772995674.855][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND FindChildElement {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.724",
+   "using": "xpath",
+   "value": ".//img[@class='UCc1lI']"
+}
+[1772995674.855][INFO]: Waiting for pending navigations...
+[1772995674.857][INFO]: Done waiting for pending navigations. Status: ok
+[1772995674.866][INFO]: Waiting for pending navigations...
+[1772995674.868][INFO]: Done waiting for pending navigations. Status: ok
+[1772995674.868][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE FindChildElement {
+   "element-6066-11e4-a52e-4f735466cecf": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.769"
+}
+[1772995674.873][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND FindChildElement {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.724",
+   "using": "xpath",
+   "value": ".//span[@class='Wphh3N']"
+}
+[1772995674.873][INFO]: Waiting for pending navigations...
+[1772995674.875][INFO]: Done waiting for pending navigations. Status: ok
+[1772995674.888][INFO]: Waiting for pending navigations...
+[1772995674.890][INFO]: Done waiting for pending navigations. Status: ok
+[1772995674.890][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE FindChildElement ERROR no such element: Unable to locate element: {"method":"xpath","selector":".//span[@class='Wphh3N']"}
+  (Session info: chrome=145.0.7632.160)
+[1772995674.896][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND FindChildElement {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.725",
+   "using": "xpath",
+   "value": ".//a[@class='pIpigb']"
+}
+[1772995674.896][INFO]: Waiting for pending navigations...
+[1772995674.898][INFO]: Done waiting for pending navigations. Status: ok
+[1772995674.915][INFO]: Waiting for pending navigations...
+[1772995674.916][INFO]: Done waiting for pending navigations. Status: ok
+[1772995674.917][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE FindChildElement {
+   "element-6066-11e4-a52e-4f735466cecf": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.770"
+}
+[1772995674.922][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND FindChildElement {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.725",
+   "using": "xpath",
+   "value": ".//img[@class='UCc1lI']"
+}
+[1772995674.923][INFO]: Waiting for pending navigations...
+[1772995674.925][INFO]: Done waiting for pending navigations. Status: ok
+[1772995674.941][INFO]: Waiting for pending navigations...
+[1772995674.943][INFO]: Done waiting for pending navigations. Status: ok
+[1772995674.944][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE FindChildElement {
+   "element-6066-11e4-a52e-4f735466cecf": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.771"
+}
+[1772995674.949][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND FindChildElement {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.725",
+   "using": "xpath",
+   "value": ".//span[@class='Wphh3N']"
+}
+[1772995674.950][INFO]: Waiting for pending navigations...
+[1772995674.952][INFO]: Done waiting for pending navigations. Status: ok
+[1772995674.966][INFO]: Waiting for pending navigations...
+[1772995674.968][INFO]: Done waiting for pending navigations. Status: ok
+[1772995674.968][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE FindChildElement ERROR no such element: Unable to locate element: {"method":"xpath","selector":".//span[@class='Wphh3N']"}
+  (Session info: chrome=145.0.7632.160)
+[1772995674.973][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND FindChildElement {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.726",
+   "using": "xpath",
+   "value": ".//a[@class='pIpigb']"
+}
+[1772995674.974][INFO]: Waiting for pending navigations...
+[1772995674.975][INFO]: Done waiting for pending navigations. Status: ok
+[1772995674.995][INFO]: Waiting for pending navigations...
+[1772995674.997][INFO]: Done waiting for pending navigations. Status: ok
+[1772995674.997][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE FindChildElement {
+   "element-6066-11e4-a52e-4f735466cecf": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.772"
+}
+[1772995675.003][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND FindChildElement {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.726",
+   "using": "xpath",
+   "value": ".//img[@class='UCc1lI']"
+}
+[1772995675.003][INFO]: Waiting for pending navigations...
+[1772995675.006][INFO]: Done waiting for pending navigations. Status: ok
+[1772995675.022][INFO]: Waiting for pending navigations...
+[1772995675.025][INFO]: Done waiting for pending navigations. Status: ok
+[1772995675.025][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE FindChildElement {
+   "element-6066-11e4-a52e-4f735466cecf": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.773"
+}
+[1772995675.031][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND FindChildElement {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.726",
+   "using": "xpath",
+   "value": ".//span[@class='Wphh3N']"
+}
+[1772995675.031][INFO]: Waiting for pending navigations...
+[1772995675.033][INFO]: Done waiting for pending navigations. Status: ok
+[1772995675.052][INFO]: Waiting for pending navigations...
+[1772995675.053][INFO]: Done waiting for pending navigations. Status: ok
+[1772995675.054][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE FindChildElement ERROR no such element: Unable to locate element: {"method":"xpath","selector":".//span[@class='Wphh3N']"}
+  (Session info: chrome=145.0.7632.160)
+[1772995675.060][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND FindChildElement {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.727",
+   "using": "xpath",
+   "value": ".//a[@class='pIpigb']"
+}
+[1772995675.061][INFO]: Waiting for pending navigations...
+[1772995675.063][INFO]: Done waiting for pending navigations. Status: ok
+[1772995675.078][INFO]: Waiting for pending navigations...
+[1772995675.080][INFO]: Done waiting for pending navigations. Status: ok
+[1772995675.080][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE FindChildElement {
+   "element-6066-11e4-a52e-4f735466cecf": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.774"
+}
+[1772995675.084][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND FindChildElement {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.727",
+   "using": "xpath",
+   "value": ".//img[@class='UCc1lI']"
+}
+[1772995675.084][INFO]: Waiting for pending navigations...
+[1772995675.086][INFO]: Done waiting for pending navigations. Status: ok
+[1772995675.101][INFO]: Waiting for pending navigations...
+[1772995675.103][INFO]: Done waiting for pending navigations. Status: ok
+[1772995675.103][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE FindChildElement {
+   "element-6066-11e4-a52e-4f735466cecf": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.775"
+}
+[1772995675.109][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND FindChildElement {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.727",
+   "using": "xpath",
+   "value": ".//span[@class='Wphh3N']"
+}
+[1772995675.110][INFO]: Waiting for pending navigations...
+[1772995675.112][INFO]: Done waiting for pending navigations. Status: ok
+[1772995675.131][INFO]: Waiting for pending navigations...
+[1772995675.133][INFO]: Done waiting for pending navigations. Status: ok
+[1772995675.133][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE FindChildElement ERROR no such element: Unable to locate element: {"method":"xpath","selector":".//span[@class='Wphh3N']"}
+  (Session info: chrome=145.0.7632.160)
+[1772995675.139][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND FindChildElement {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.728",
+   "using": "xpath",
+   "value": ".//a[@class='pIpigb']"
+}
+[1772995675.139][INFO]: Waiting for pending navigations...
+[1772995675.142][INFO]: Done waiting for pending navigations. Status: ok
+[1772995675.157][INFO]: Waiting for pending navigations...
+[1772995675.158][INFO]: Done waiting for pending navigations. Status: ok
+[1772995675.158][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE FindChildElement {
+   "element-6066-11e4-a52e-4f735466cecf": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.776"
+}
+[1772995675.162][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND FindChildElement {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.728",
+   "using": "xpath",
+   "value": ".//img[@class='UCc1lI']"
+}
+[1772995675.163][INFO]: Waiting for pending navigations...
+[1772995675.165][INFO]: Done waiting for pending navigations. Status: ok
+[1772995675.179][INFO]: Waiting for pending navigations...
+[1772995675.181][INFO]: Done waiting for pending navigations. Status: ok
+[1772995675.181][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE FindChildElement {
+   "element-6066-11e4-a52e-4f735466cecf": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.777"
+}
+[1772995675.185][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND FindChildElement {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.728",
+   "using": "xpath",
+   "value": ".//span[@class='Wphh3N']"
+}
+[1772995675.186][INFO]: Waiting for pending navigations...
+[1772995675.188][INFO]: Done waiting for pending navigations. Status: ok
+[1772995675.202][INFO]: Waiting for pending navigations...
+[1772995675.203][INFO]: Done waiting for pending navigations. Status: ok
+[1772995675.203][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE FindChildElement ERROR no such element: Unable to locate element: {"method":"xpath","selector":".//span[@class='Wphh3N']"}
+  (Session info: chrome=145.0.7632.160)
+[1772995675.208][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND FindChildElement {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.729",
+   "using": "xpath",
+   "value": ".//a[@class='pIpigb']"
+}
+[1772995675.208][INFO]: Waiting for pending navigations...
+[1772995675.209][INFO]: Done waiting for pending navigations. Status: ok
+[1772995675.223][INFO]: Waiting for pending navigations...
+[1772995675.225][INFO]: Done waiting for pending navigations. Status: ok
+[1772995675.225][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE FindChildElement {
+   "element-6066-11e4-a52e-4f735466cecf": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.778"
+}
+[1772995675.229][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND FindChildElement {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.729",
+   "using": "xpath",
+   "value": ".//img[@class='UCc1lI']"
+}
+[1772995675.229][INFO]: Waiting for pending navigations...
+[1772995675.231][INFO]: Done waiting for pending navigations. Status: ok
+[1772995675.240][INFO]: Waiting for pending navigations...
+[1772995675.241][INFO]: Done waiting for pending navigations. Status: ok
+[1772995675.241][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE FindChildElement {
+   "element-6066-11e4-a52e-4f735466cecf": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.779"
+}
+[1772995675.244][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND FindChildElement {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.729",
+   "using": "xpath",
+   "value": ".//span[@class='Wphh3N']"
+}
+[1772995675.244][INFO]: Waiting for pending navigations...
+[1772995675.245][INFO]: Done waiting for pending navigations. Status: ok
+[1772995675.254][INFO]: Waiting for pending navigations...
+[1772995675.255][INFO]: Done waiting for pending navigations. Status: ok
+[1772995675.255][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE FindChildElement ERROR no such element: Unable to locate element: {"method":"xpath","selector":".//span[@class='Wphh3N']"}
+  (Session info: chrome=145.0.7632.160)
+[1772995675.260][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND FindChildElement {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.730",
+   "using": "xpath",
+   "value": ".//a[@class='pIpigb']"
+}
+[1772995675.260][INFO]: Waiting for pending navigations...
+[1772995675.262][INFO]: Done waiting for pending navigations. Status: ok
+[1772995675.276][INFO]: Waiting for pending navigations...
+[1772995675.278][INFO]: Done waiting for pending navigations. Status: ok
+[1772995675.278][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE FindChildElement {
+   "element-6066-11e4-a52e-4f735466cecf": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.780"
+}
+[1772995675.282][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND FindChildElement {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.730",
+   "using": "xpath",
+   "value": ".//img[@class='UCc1lI']"
+}
+[1772995675.282][INFO]: Waiting for pending navigations...
+[1772995675.283][INFO]: Done waiting for pending navigations. Status: ok
+[1772995675.299][INFO]: Waiting for pending navigations...
+[1772995675.300][INFO]: Done waiting for pending navigations. Status: ok
+[1772995675.300][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE FindChildElement {
+   "element-6066-11e4-a52e-4f735466cecf": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.781"
+}
+[1772995675.305][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND FindChildElement {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.730",
+   "using": "xpath",
+   "value": ".//span[@class='Wphh3N']"
+}
+[1772995675.305][INFO]: Waiting for pending navigations...
+[1772995675.307][INFO]: Done waiting for pending navigations. Status: ok
+[1772995675.325][INFO]: Waiting for pending navigations...
+[1772995675.327][INFO]: Done waiting for pending navigations. Status: ok
+[1772995675.327][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE FindChildElement ERROR no such element: Unable to locate element: {"method":"xpath","selector":".//span[@class='Wphh3N']"}
+  (Session info: chrome=145.0.7632.160)
+[1772995675.331][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND FindChildElement {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.731",
+   "using": "xpath",
+   "value": ".//a[@class='pIpigb']"
+}
+[1772995675.331][INFO]: Waiting for pending navigations...
+[1772995675.333][INFO]: Done waiting for pending navigations. Status: ok
+[1772995675.344][INFO]: Waiting for pending navigations...
+[1772995675.344][INFO]: Done waiting for pending navigations. Status: ok
+[1772995675.344][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE FindChildElement {
+   "element-6066-11e4-a52e-4f735466cecf": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.782"
+}
+[1772995675.348][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND FindChildElement {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.731",
+   "using": "xpath",
+   "value": ".//img[@class='UCc1lI']"
+}
+[1772995675.348][INFO]: Waiting for pending navigations...
+[1772995675.349][INFO]: Done waiting for pending navigations. Status: ok
+[1772995675.358][INFO]: Waiting for pending navigations...
+[1772995675.360][INFO]: Done waiting for pending navigations. Status: ok
+[1772995675.361][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE FindChildElement {
+   "element-6066-11e4-a52e-4f735466cecf": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.783"
+}
+[1772995675.364][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND FindChildElement {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.731",
+   "using": "xpath",
+   "value": ".//span[@class='Wphh3N']"
+}
+[1772995675.364][INFO]: Waiting for pending navigations...
+[1772995675.366][INFO]: Done waiting for pending navigations. Status: ok
+[1772995675.380][INFO]: Waiting for pending navigations...
+[1772995675.381][INFO]: Done waiting for pending navigations. Status: ok
+[1772995675.381][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE FindChildElement ERROR no such element: Unable to locate element: {"method":"xpath","selector":".//span[@class='Wphh3N']"}
+  (Session info: chrome=145.0.7632.160)
+[1772995675.385][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND FindChildElement {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.732",
+   "using": "xpath",
+   "value": ".//a[@class='pIpigb']"
+}
+[1772995675.385][INFO]: Waiting for pending navigations...
+[1772995675.386][INFO]: Done waiting for pending navigations. Status: ok
+[1772995675.396][INFO]: Waiting for pending navigations...
+[1772995675.398][INFO]: Done waiting for pending navigations. Status: ok
+[1772995675.398][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE FindChildElement {
+   "element-6066-11e4-a52e-4f735466cecf": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.784"
+}
+[1772995675.402][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND FindChildElement {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.732",
+   "using": "xpath",
+   "value": ".//img[@class='UCc1lI']"
+}
+[1772995675.402][INFO]: Waiting for pending navigations...
+[1772995675.404][INFO]: Done waiting for pending navigations. Status: ok
+[1772995675.419][INFO]: Waiting for pending navigations...
+[1772995675.420][INFO]: Done waiting for pending navigations. Status: ok
+[1772995675.420][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE FindChildElement {
+   "element-6066-11e4-a52e-4f735466cecf": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.785"
+}
+[1772995675.424][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND FindChildElement {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.732",
+   "using": "xpath",
+   "value": ".//span[@class='Wphh3N']"
+}
+[1772995675.424][INFO]: Waiting for pending navigations...
+[1772995675.425][INFO]: Done waiting for pending navigations. Status: ok
+[1772995675.436][INFO]: Waiting for pending navigations...
+[1772995675.438][INFO]: Done waiting for pending navigations. Status: ok
+[1772995675.438][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE FindChildElement ERROR no such element: Unable to locate element: {"method":"xpath","selector":".//span[@class='Wphh3N']"}
+  (Session info: chrome=145.0.7632.160)
+[1772995675.443][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND FindChildElement {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.733",
+   "using": "xpath",
+   "value": ".//a[@class='pIpigb']"
+}
+[1772995675.443][INFO]: Waiting for pending navigations...
+[1772995675.446][INFO]: Done waiting for pending navigations. Status: ok
+[1772995675.462][INFO]: Waiting for pending navigations...
+[1772995675.465][INFO]: Done waiting for pending navigations. Status: ok
+[1772995675.465][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE FindChildElement {
+   "element-6066-11e4-a52e-4f735466cecf": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.786"
+}
+[1772995675.470][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND FindChildElement {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.733",
+   "using": "xpath",
+   "value": ".//img[@class='UCc1lI']"
+}
+[1772995675.470][INFO]: Waiting for pending navigations...
+[1772995675.471][INFO]: Done waiting for pending navigations. Status: ok
+[1772995675.481][INFO]: Waiting for pending navigations...
+[1772995675.482][INFO]: Done waiting for pending navigations. Status: ok
+[1772995675.483][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE FindChildElement {
+   "element-6066-11e4-a52e-4f735466cecf": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.787"
+}
+[1772995675.487][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND FindChildElement {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.733",
+   "using": "xpath",
+   "value": ".//span[@class='Wphh3N']"
+}
+[1772995675.487][INFO]: Waiting for pending navigations...
+[1772995675.489][INFO]: Done waiting for pending navigations. Status: ok
+[1772995675.505][INFO]: Waiting for pending navigations...
+[1772995675.507][INFO]: Done waiting for pending navigations. Status: ok
+[1772995675.507][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE FindChildElement ERROR no such element: Unable to locate element: {"method":"xpath","selector":".//span[@class='Wphh3N']"}
+  (Session info: chrome=145.0.7632.160)
+[1772995675.512][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND FindChildElement {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.734",
+   "using": "xpath",
+   "value": ".//a[@class='pIpigb']"
+}
+[1772995675.512][INFO]: Waiting for pending navigations...
+[1772995675.514][INFO]: Done waiting for pending navigations. Status: ok
+[1772995675.527][INFO]: Waiting for pending navigations...
+[1772995675.529][INFO]: Done waiting for pending navigations. Status: ok
+[1772995675.529][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE FindChildElement {
+   "element-6066-11e4-a52e-4f735466cecf": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.788"
+}
+[1772995675.532][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND FindChildElement {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.734",
+   "using": "xpath",
+   "value": ".//img[@class='UCc1lI']"
+}
+[1772995675.532][INFO]: Waiting for pending navigations...
+[1772995675.534][INFO]: Done waiting for pending navigations. Status: ok
+[1772995675.544][INFO]: Waiting for pending navigations...
+[1772995675.545][INFO]: Done waiting for pending navigations. Status: ok
+[1772995675.545][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE FindChildElement {
+   "element-6066-11e4-a52e-4f735466cecf": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.789"
+}
+[1772995675.549][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND FindChildElement {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.734",
+   "using": "xpath",
+   "value": ".//span[@class='Wphh3N']"
+}
+[1772995675.549][INFO]: Waiting for pending navigations...
+[1772995675.551][INFO]: Done waiting for pending navigations. Status: ok
+[1772995675.566][INFO]: Waiting for pending navigations...
+[1772995675.568][INFO]: Done waiting for pending navigations. Status: ok
+[1772995675.568][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE FindChildElement ERROR no such element: Unable to locate element: {"method":"xpath","selector":".//span[@class='Wphh3N']"}
+  (Session info: chrome=145.0.7632.160)
+[1772995675.572][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND FindChildElement {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.735",
+   "using": "xpath",
+   "value": ".//a[@class='pIpigb']"
+}
+[1772995675.572][INFO]: Waiting for pending navigations...
+[1772995675.574][INFO]: Done waiting for pending navigations. Status: ok
+[1772995675.589][INFO]: Waiting for pending navigations...
+[1772995675.592][INFO]: Done waiting for pending navigations. Status: ok
+[1772995675.592][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE FindChildElement {
+   "element-6066-11e4-a52e-4f735466cecf": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.790"
+}
+[1772995675.595][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND FindChildElement {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.735",
+   "using": "xpath",
+   "value": ".//img[@class='UCc1lI']"
+}
+[1772995675.595][INFO]: Waiting for pending navigations...
+[1772995675.597][INFO]: Done waiting for pending navigations. Status: ok
+[1772995675.611][INFO]: Waiting for pending navigations...
+[1772995675.612][INFO]: Done waiting for pending navigations. Status: ok
+[1772995675.612][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE FindChildElement {
+   "element-6066-11e4-a52e-4f735466cecf": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.791"
+}
+[1772995675.616][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND FindChildElement {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.735",
+   "using": "xpath",
+   "value": ".//span[@class='Wphh3N']"
+}
+[1772995675.616][INFO]: Waiting for pending navigations...
+[1772995675.618][INFO]: Done waiting for pending navigations. Status: ok
+[1772995675.632][INFO]: Waiting for pending navigations...
+[1772995675.634][INFO]: Done waiting for pending navigations. Status: ok
+[1772995675.634][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE FindChildElement ERROR no such element: Unable to locate element: {"method":"xpath","selector":".//span[@class='Wphh3N']"}
+  (Session info: chrome=145.0.7632.160)
+[1772995675.638][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND FindChildElement {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.736",
+   "using": "xpath",
+   "value": ".//a[@class='pIpigb']"
+}
+[1772995675.638][INFO]: Waiting for pending navigations...
+[1772995675.640][INFO]: Done waiting for pending navigations. Status: ok
+[1772995675.655][INFO]: Waiting for pending navigations...
+[1772995675.657][INFO]: Done waiting for pending navigations. Status: ok
+[1772995675.657][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE FindChildElement {
+   "element-6066-11e4-a52e-4f735466cecf": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.792"
+}
+[1772995675.663][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND FindChildElement {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.736",
+   "using": "xpath",
+   "value": ".//img[@class='UCc1lI']"
+}
+[1772995675.663][INFO]: Waiting for pending navigations...
+[1772995675.665][INFO]: Done waiting for pending navigations. Status: ok
+[1772995675.683][INFO]: Waiting for pending navigations...
+[1772995675.685][INFO]: Done waiting for pending navigations. Status: ok
+[1772995675.685][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE FindChildElement {
+   "element-6066-11e4-a52e-4f735466cecf": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.793"
+}
+[1772995675.691][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND FindChildElement {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.736",
+   "using": "xpath",
+   "value": ".//span[@class='Wphh3N']"
+}
+[1772995675.691][INFO]: Waiting for pending navigations...
+[1772995675.693][INFO]: Done waiting for pending navigations. Status: ok
+[1772995675.712][INFO]: Waiting for pending navigations...
+[1772995675.715][INFO]: Done waiting for pending navigations. Status: ok
+[1772995675.715][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE FindChildElement ERROR no such element: Unable to locate element: {"method":"xpath","selector":".//span[@class='Wphh3N']"}
+  (Session info: chrome=145.0.7632.160)
+[1772995675.719][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND FindChildElement {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.737",
+   "using": "xpath",
+   "value": ".//a[@class='pIpigb']"
+}
+[1772995675.720][INFO]: Waiting for pending navigations...
+[1772995675.722][INFO]: Done waiting for pending navigations. Status: ok
+[1772995675.736][INFO]: Waiting for pending navigations...
+[1772995675.737][INFO]: Done waiting for pending navigations. Status: ok
+[1772995675.737][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE FindChildElement {
+   "element-6066-11e4-a52e-4f735466cecf": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.794"
+}
+[1772995675.742][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND FindChildElement {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.737",
+   "using": "xpath",
+   "value": ".//img[@class='UCc1lI']"
+}
+[1772995675.742][INFO]: Waiting for pending navigations...
+[1772995675.744][INFO]: Done waiting for pending navigations. Status: ok
+[1772995675.759][INFO]: Waiting for pending navigations...
+[1772995675.760][INFO]: Done waiting for pending navigations. Status: ok
+[1772995675.760][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE FindChildElement {
+   "element-6066-11e4-a52e-4f735466cecf": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.795"
+}
+[1772995675.764][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND FindChildElement {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.737",
+   "using": "xpath",
+   "value": ".//span[@class='Wphh3N']"
+}
+[1772995675.764][INFO]: Waiting for pending navigations...
+[1772995675.767][INFO]: Done waiting for pending navigations. Status: ok
+[1772995675.778][INFO]: Waiting for pending navigations...
+[1772995675.780][INFO]: Done waiting for pending navigations. Status: ok
+[1772995675.780][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE FindChildElement ERROR no such element: Unable to locate element: {"method":"xpath","selector":".//span[@class='Wphh3N']"}
+  (Session info: chrome=145.0.7632.160)
+[1772995675.784][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND FindChildElement {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.738",
+   "using": "xpath",
+   "value": ".//a[@class='pIpigb']"
+}
+[1772995675.784][INFO]: Waiting for pending navigations...
+[1772995675.785][INFO]: Done waiting for pending navigations. Status: ok
+[1772995675.799][INFO]: Waiting for pending navigations...
+[1772995675.801][INFO]: Done waiting for pending navigations. Status: ok
+[1772995675.801][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE FindChildElement {
+   "element-6066-11e4-a52e-4f735466cecf": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.796"
+}
+[1772995675.805][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND FindChildElement {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.738",
+   "using": "xpath",
+   "value": ".//img[@class='UCc1lI']"
+}
+[1772995675.805][INFO]: Waiting for pending navigations...
+[1772995675.807][INFO]: Done waiting for pending navigations. Status: ok
+[1772995675.825][INFO]: Waiting for pending navigations...
+[1772995675.827][INFO]: Done waiting for pending navigations. Status: ok
+[1772995675.827][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE FindChildElement {
+   "element-6066-11e4-a52e-4f735466cecf": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.797"
+}
+[1772995675.831][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND FindChildElement {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.738",
+   "using": "xpath",
+   "value": ".//span[@class='Wphh3N']"
+}
+[1772995675.831][INFO]: Waiting for pending navigations...
+[1772995675.833][INFO]: Done waiting for pending navigations. Status: ok
+[1772995675.849][INFO]: Waiting for pending navigations...
+[1772995675.851][INFO]: Done waiting for pending navigations. Status: ok
+[1772995675.851][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE FindChildElement ERROR no such element: Unable to locate element: {"method":"xpath","selector":".//span[@class='Wphh3N']"}
+  (Session info: chrome=145.0.7632.160)
+[1772995675.855][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND FindChildElement {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.739",
+   "using": "xpath",
+   "value": ".//a[@class='pIpigb']"
+}
+[1772995675.855][INFO]: Waiting for pending navigations...
+[1772995675.857][INFO]: Done waiting for pending navigations. Status: ok
+[1772995675.872][INFO]: Waiting for pending navigations...
+[1772995675.873][INFO]: Done waiting for pending navigations. Status: ok
+[1772995675.873][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE FindChildElement {
+   "element-6066-11e4-a52e-4f735466cecf": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.798"
+}
+[1772995675.876][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND FindChildElement {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.739",
+   "using": "xpath",
+   "value": ".//img[@class='UCc1lI']"
+}
+[1772995675.876][INFO]: Waiting for pending navigations...
+[1772995675.877][INFO]: Done waiting for pending navigations. Status: ok
+[1772995675.890][INFO]: Waiting for pending navigations...
+[1772995675.891][INFO]: Done waiting for pending navigations. Status: ok
+[1772995675.892][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE FindChildElement {
+   "element-6066-11e4-a52e-4f735466cecf": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.799"
+}
+[1772995675.895][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND FindChildElement {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.739",
+   "using": "xpath",
+   "value": ".//span[@class='Wphh3N']"
+}
+[1772995675.895][INFO]: Waiting for pending navigations...
+[1772995675.897][INFO]: Done waiting for pending navigations. Status: ok
+[1772995675.914][INFO]: Waiting for pending navigations...
+[1772995675.916][INFO]: Done waiting for pending navigations. Status: ok
+[1772995675.916][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE FindChildElement ERROR no such element: Unable to locate element: {"method":"xpath","selector":".//span[@class='Wphh3N']"}
+  (Session info: chrome=145.0.7632.160)
+[1772995675.920][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND FindChildElement {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.740",
+   "using": "xpath",
+   "value": ".//a[@class='pIpigb']"
+}
+[1772995675.921][INFO]: Waiting for pending navigations...
+[1772995675.923][INFO]: Done waiting for pending navigations. Status: ok
+[1772995675.936][INFO]: Waiting for pending navigations...
+[1772995675.938][INFO]: Done waiting for pending navigations. Status: ok
+[1772995675.938][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE FindChildElement {
+   "element-6066-11e4-a52e-4f735466cecf": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.800"
+}
+[1772995675.942][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND FindChildElement {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.740",
+   "using": "xpath",
+   "value": ".//img[@class='UCc1lI']"
+}
+[1772995675.942][INFO]: Waiting for pending navigations...
+[1772995675.944][INFO]: Done waiting for pending navigations. Status: ok
+[1772995675.957][INFO]: Waiting for pending navigations...
+[1772995675.959][INFO]: Done waiting for pending navigations. Status: ok
+[1772995675.959][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE FindChildElement {
+   "element-6066-11e4-a52e-4f735466cecf": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.801"
+}
+[1772995675.962][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND FindChildElement {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.740",
+   "using": "xpath",
+   "value": ".//span[@class='Wphh3N']"
+}
+[1772995675.962][INFO]: Waiting for pending navigations...
+[1772995675.963][INFO]: Done waiting for pending navigations. Status: ok
+[1772995675.977][INFO]: Waiting for pending navigations...
+[1772995675.978][INFO]: Done waiting for pending navigations. Status: ok
+[1772995675.978][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE FindChildElement ERROR no such element: Unable to locate element: {"method":"xpath","selector":".//span[@class='Wphh3N']"}
+  (Session info: chrome=145.0.7632.160)
+[1772995675.983][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND FindChildElement {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.741",
+   "using": "xpath",
+   "value": ".//a[@class='pIpigb']"
+}
+[1772995675.983][INFO]: Waiting for pending navigations...
+[1772995675.984][INFO]: Done waiting for pending navigations. Status: ok
+[1772995675.995][INFO]: Waiting for pending navigations...
+[1772995675.996][INFO]: Done waiting for pending navigations. Status: ok
+[1772995675.996][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE FindChildElement {
+   "element-6066-11e4-a52e-4f735466cecf": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.802"
+}
+[1772995675.999][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND FindChildElement {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.741",
+   "using": "xpath",
+   "value": ".//img[@class='UCc1lI']"
+}
+[1772995675.999][INFO]: Waiting for pending navigations...
+[1772995676.001][INFO]: Done waiting for pending navigations. Status: ok
+[1772995676.011][INFO]: Waiting for pending navigations...
+[1772995676.013][INFO]: Done waiting for pending navigations. Status: ok
+[1772995676.013][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE FindChildElement {
+   "element-6066-11e4-a52e-4f735466cecf": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.803"
+}
+[1772995676.016][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND FindChildElement {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.741",
+   "using": "xpath",
+   "value": ".//span[@class='Wphh3N']"
+}
+[1772995676.016][INFO]: Waiting for pending navigations...
+[1772995676.018][INFO]: Done waiting for pending navigations. Status: ok
+[1772995676.031][INFO]: Waiting for pending navigations...
+[1772995676.033][INFO]: Done waiting for pending navigations. Status: ok
+[1772995676.033][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE FindChildElement ERROR no such element: Unable to locate element: {"method":"xpath","selector":".//span[@class='Wphh3N']"}
+  (Session info: chrome=145.0.7632.160)
+[1772995676.037][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND FindChildElement {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.742",
+   "using": "xpath",
+   "value": ".//a[@class='pIpigb']"
+}
+[1772995676.037][INFO]: Waiting for pending navigations...
+[1772995676.039][INFO]: Done waiting for pending navigations. Status: ok
+[1772995676.054][INFO]: Waiting for pending navigations...
+[1772995676.056][INFO]: Done waiting for pending navigations. Status: ok
+[1772995676.056][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE FindChildElement {
+   "element-6066-11e4-a52e-4f735466cecf": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.804"
+}
+[1772995676.060][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND FindChildElement {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.742",
+   "using": "xpath",
+   "value": ".//img[@class='UCc1lI']"
+}
+[1772995676.060][INFO]: Waiting for pending navigations...
+[1772995676.062][INFO]: Done waiting for pending navigations. Status: ok
+[1772995676.076][INFO]: Waiting for pending navigations...
+[1772995676.077][INFO]: Done waiting for pending navigations. Status: ok
+[1772995676.077][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE FindChildElement {
+   "element-6066-11e4-a52e-4f735466cecf": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.805"
+}
+[1772995676.081][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND FindChildElement {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.742",
+   "using": "xpath",
+   "value": ".//span[@class='Wphh3N']"
+}
+[1772995676.081][INFO]: Waiting for pending navigations...
+[1772995676.083][INFO]: Done waiting for pending navigations. Status: ok
+[1772995676.095][INFO]: Waiting for pending navigations...
+[1772995676.097][INFO]: Done waiting for pending navigations. Status: ok
+[1772995676.097][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE FindChildElement ERROR no such element: Unable to locate element: {"method":"xpath","selector":".//span[@class='Wphh3N']"}
+  (Session info: chrome=145.0.7632.160)
+[1772995676.102][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND FindChildElement {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.743",
+   "using": "xpath",
+   "value": ".//a[@class='pIpigb']"
+}
+[1772995676.102][INFO]: Waiting for pending navigations...
+[1772995676.104][INFO]: Done waiting for pending navigations. Status: ok
+[1772995676.119][INFO]: Waiting for pending navigations...
+[1772995676.121][INFO]: Done waiting for pending navigations. Status: ok
+[1772995676.121][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE FindChildElement {
+   "element-6066-11e4-a52e-4f735466cecf": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.806"
+}
+[1772995676.126][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND FindChildElement {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.743",
+   "using": "xpath",
+   "value": ".//img[@class='UCc1lI']"
+}
+[1772995676.126][INFO]: Waiting for pending navigations...
+[1772995676.128][INFO]: Done waiting for pending navigations. Status: ok
+[1772995676.136][INFO]: Waiting for pending navigations...
+[1772995676.136][INFO]: Done waiting for pending navigations. Status: ok
+[1772995676.137][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE FindChildElement {
+   "element-6066-11e4-a52e-4f735466cecf": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.807"
+}
+[1772995676.140][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND FindChildElement {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.743",
+   "using": "xpath",
+   "value": ".//span[@class='Wphh3N']"
+}
+[1772995676.140][INFO]: Waiting for pending navigations...
+[1772995676.142][INFO]: Done waiting for pending navigations. Status: ok
+[1772995676.152][INFO]: Waiting for pending navigations...
+[1772995676.153][INFO]: Done waiting for pending navigations. Status: ok
+[1772995676.153][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE FindChildElement ERROR no such element: Unable to locate element: {"method":"xpath","selector":".//span[@class='Wphh3N']"}
+  (Session info: chrome=145.0.7632.160)
+[1772995676.157][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND FindChildElement {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.744",
+   "using": "xpath",
+   "value": ".//a[@class='pIpigb']"
+}
+[1772995676.157][INFO]: Waiting for pending navigations...
+[1772995676.159][INFO]: Done waiting for pending navigations. Status: ok
+[1772995676.168][INFO]: Waiting for pending navigations...
+[1772995676.169][INFO]: Done waiting for pending navigations. Status: ok
+[1772995676.169][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE FindChildElement {
+   "element-6066-11e4-a52e-4f735466cecf": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.808"
+}
+[1772995676.172][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND FindChildElement {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.744",
+   "using": "xpath",
+   "value": ".//img[@class='UCc1lI']"
+}
+[1772995676.173][INFO]: Waiting for pending navigations...
+[1772995676.175][INFO]: Done waiting for pending navigations. Status: ok
+[1772995676.184][INFO]: Waiting for pending navigations...
+[1772995676.185][INFO]: Done waiting for pending navigations. Status: ok
+[1772995676.185][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE FindChildElement {
+   "element-6066-11e4-a52e-4f735466cecf": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.809"
+}
+[1772995676.188][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND FindChildElement {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.744",
+   "using": "xpath",
+   "value": ".//span[@class='Wphh3N']"
+}
+[1772995676.188][INFO]: Waiting for pending navigations...
+[1772995676.189][INFO]: Done waiting for pending navigations. Status: ok
+[1772995676.199][INFO]: Waiting for pending navigations...
+[1772995676.200][INFO]: Done waiting for pending navigations. Status: ok
+[1772995676.200][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE FindChildElement ERROR no such element: Unable to locate element: {"method":"xpath","selector":".//span[@class='Wphh3N']"}
+  (Session info: chrome=145.0.7632.160)
+[1772995676.204][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND FindChildElement {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.745",
+   "using": "xpath",
+   "value": ".//a[@class='pIpigb']"
+}
+[1772995676.204][INFO]: Waiting for pending navigations...
+[1772995676.206][INFO]: Done waiting for pending navigations. Status: ok
+[1772995676.215][INFO]: Waiting for pending navigations...
+[1772995676.216][INFO]: Done waiting for pending navigations. Status: ok
+[1772995676.216][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE FindChildElement {
+   "element-6066-11e4-a52e-4f735466cecf": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.810"
+}
+[1772995676.219][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND FindChildElement {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.745",
+   "using": "xpath",
+   "value": ".//img[@class='UCc1lI']"
+}
+[1772995676.219][INFO]: Waiting for pending navigations...
+[1772995676.220][INFO]: Done waiting for pending navigations. Status: ok
+[1772995676.229][INFO]: Waiting for pending navigations...
+[1772995676.230][INFO]: Done waiting for pending navigations. Status: ok
+[1772995676.230][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE FindChildElement {
+   "element-6066-11e4-a52e-4f735466cecf": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.811"
+}
+[1772995676.233][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND FindChildElement {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.745",
+   "using": "xpath",
+   "value": ".//span[@class='Wphh3N']"
+}
+[1772995676.233][INFO]: Waiting for pending navigations...
+[1772995676.234][INFO]: Done waiting for pending navigations. Status: ok
+[1772995676.241][INFO]: Waiting for pending navigations...
+[1772995676.243][INFO]: Done waiting for pending navigations. Status: ok
+[1772995676.243][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE FindChildElement ERROR no such element: Unable to locate element: {"method":"xpath","selector":".//span[@class='Wphh3N']"}
+  (Session info: chrome=145.0.7632.160)
+[1772995676.246][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND FindChildElement {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.746",
+   "using": "xpath",
+   "value": ".//a[@class='pIpigb']"
+}
+[1772995676.247][INFO]: Waiting for pending navigations...
+[1772995676.247][INFO]: Done waiting for pending navigations. Status: ok
+[1772995676.255][INFO]: Waiting for pending navigations...
+[1772995676.256][INFO]: Done waiting for pending navigations. Status: ok
+[1772995676.256][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE FindChildElement {
+   "element-6066-11e4-a52e-4f735466cecf": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.812"
+}
+[1772995676.260][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND FindChildElement {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.746",
+   "using": "xpath",
+   "value": ".//img[@class='UCc1lI']"
+}
+[1772995676.260][INFO]: Waiting for pending navigations...
+[1772995676.261][INFO]: Done waiting for pending navigations. Status: ok
+[1772995676.271][INFO]: Waiting for pending navigations...
+[1772995676.271][INFO]: Done waiting for pending navigations. Status: ok
+[1772995676.272][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE FindChildElement {
+   "element-6066-11e4-a52e-4f735466cecf": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.813"
+}
+[1772995676.277][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND FindChildElement {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.746",
+   "using": "xpath",
+   "value": ".//span[@class='Wphh3N']"
+}
+[1772995676.277][INFO]: Waiting for pending navigations...
+[1772995676.279][INFO]: Done waiting for pending navigations. Status: ok
+[1772995676.289][INFO]: Waiting for pending navigations...
+[1772995676.290][INFO]: Done waiting for pending navigations. Status: ok
+[1772995676.290][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE FindChildElement ERROR no such element: Unable to locate element: {"method":"xpath","selector":".//span[@class='Wphh3N']"}
+  (Session info: chrome=145.0.7632.160)
+[1772995676.294][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND FindChildElement {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.747",
+   "using": "xpath",
+   "value": ".//a[@class='pIpigb']"
+}
+[1772995676.294][INFO]: Waiting for pending navigations...
+[1772995676.296][INFO]: Done waiting for pending navigations. Status: ok
+[1772995676.305][INFO]: Waiting for pending navigations...
+[1772995676.306][INFO]: Done waiting for pending navigations. Status: ok
+[1772995676.306][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE FindChildElement {
+   "element-6066-11e4-a52e-4f735466cecf": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.814"
+}
+[1772995676.309][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND FindChildElement {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.747",
+   "using": "xpath",
+   "value": ".//img[@class='UCc1lI']"
+}
+[1772995676.309][INFO]: Waiting for pending navigations...
+[1772995676.311][INFO]: Done waiting for pending navigations. Status: ok
+[1772995676.324][INFO]: Waiting for pending navigations...
+[1772995676.324][INFO]: Done waiting for pending navigations. Status: ok
+[1772995676.324][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE FindChildElement {
+   "element-6066-11e4-a52e-4f735466cecf": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.815"
+}
+[1772995676.328][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND FindChildElement {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.747",
+   "using": "xpath",
+   "value": ".//span[@class='Wphh3N']"
+}
+[1772995676.328][INFO]: Waiting for pending navigations...
+[1772995676.330][INFO]: Done waiting for pending navigations. Status: ok
+[1772995676.345][INFO]: Waiting for pending navigations...
+[1772995676.346][INFO]: Done waiting for pending navigations. Status: ok
+[1772995676.347][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE FindChildElement ERROR no such element: Unable to locate element: {"method":"xpath","selector":".//span[@class='Wphh3N']"}
+  (Session info: chrome=145.0.7632.160)
+[1772995676.350][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND FindChildElement {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.748",
+   "using": "xpath",
+   "value": ".//a[@class='pIpigb']"
+}
+[1772995676.350][INFO]: Waiting for pending navigations...
+[1772995676.352][INFO]: Done waiting for pending navigations. Status: ok
+[1772995676.369][INFO]: Waiting for pending navigations...
+[1772995676.371][INFO]: Done waiting for pending navigations. Status: ok
+[1772995676.371][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE FindChildElement {
+   "element-6066-11e4-a52e-4f735466cecf": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.816"
+}
+[1772995676.375][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND FindChildElement {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.748",
+   "using": "xpath",
+   "value": ".//img[@class='UCc1lI']"
+}
+[1772995676.375][INFO]: Waiting for pending navigations...
+[1772995676.376][INFO]: Done waiting for pending navigations. Status: ok
+[1772995676.390][INFO]: Waiting for pending navigations...
+[1772995676.391][INFO]: Done waiting for pending navigations. Status: ok
+[1772995676.391][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE FindChildElement {
+   "element-6066-11e4-a52e-4f735466cecf": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.817"
+}
+[1772995676.394][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND FindChildElement {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.748",
+   "using": "xpath",
+   "value": ".//span[@class='Wphh3N']"
+}
+[1772995676.395][INFO]: Waiting for pending navigations...
+[1772995676.397][INFO]: Done waiting for pending navigations. Status: ok
+[1772995676.413][INFO]: Waiting for pending navigations...
+[1772995676.415][INFO]: Done waiting for pending navigations. Status: ok
+[1772995676.415][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE FindChildElement ERROR no such element: Unable to locate element: {"method":"xpath","selector":".//span[@class='Wphh3N']"}
+  (Session info: chrome=145.0.7632.160)
+[1772995676.420][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND FindChildElement {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.749",
+   "using": "xpath",
+   "value": ".//a[@class='pIpigb']"
+}
+[1772995676.420][INFO]: Waiting for pending navigations...
+[1772995676.422][INFO]: Done waiting for pending navigations. Status: ok
+[1772995676.435][INFO]: Waiting for pending navigations...
+[1772995676.437][INFO]: Done waiting for pending navigations. Status: ok
+[1772995676.437][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE FindChildElement {
+   "element-6066-11e4-a52e-4f735466cecf": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.818"
+}
+[1772995676.442][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND FindChildElement {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.749",
+   "using": "xpath",
+   "value": ".//img[@class='UCc1lI']"
+}
+[1772995676.442][INFO]: Waiting for pending navigations...
+[1772995676.444][INFO]: Done waiting for pending navigations. Status: ok
+[1772995676.464][INFO]: Waiting for pending navigations...
+[1772995676.466][INFO]: Done waiting for pending navigations. Status: ok
+[1772995676.466][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE FindChildElement {
+   "element-6066-11e4-a52e-4f735466cecf": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.819"
+}
+[1772995676.470][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND FindChildElement {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.749",
+   "using": "xpath",
+   "value": ".//span[@class='Wphh3N']"
+}
+[1772995676.470][INFO]: Waiting for pending navigations...
+[1772995676.471][INFO]: Done waiting for pending navigations. Status: ok
+[1772995676.489][INFO]: Waiting for pending navigations...
+[1772995676.491][INFO]: Done waiting for pending navigations. Status: ok
+[1772995676.491][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE FindChildElement ERROR no such element: Unable to locate element: {"method":"xpath","selector":".//span[@class='Wphh3N']"}
+  (Session info: chrome=145.0.7632.160)
+[1772995676.495][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND FindChildElement {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.750",
+   "using": "xpath",
+   "value": ".//a[@class='pIpigb']"
+}
+[1772995676.495][INFO]: Waiting for pending navigations...
+[1772995676.497][INFO]: Done waiting for pending navigations. Status: ok
+[1772995676.512][INFO]: Waiting for pending navigations...
+[1772995676.514][INFO]: Done waiting for pending navigations. Status: ok
+[1772995676.515][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE FindChildElement {
+   "element-6066-11e4-a52e-4f735466cecf": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.820"
+}
+[1772995676.519][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND FindChildElement {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.750",
+   "using": "xpath",
+   "value": ".//img[@class='UCc1lI']"
+}
+[1772995676.519][INFO]: Waiting for pending navigations...
+[1772995676.521][INFO]: Done waiting for pending navigations. Status: ok
+[1772995676.536][INFO]: Waiting for pending navigations...
+[1772995676.538][INFO]: Done waiting for pending navigations. Status: ok
+[1772995676.539][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE FindChildElement {
+   "element-6066-11e4-a52e-4f735466cecf": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.821"
+}
+[1772995676.544][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND FindChildElement {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.750",
+   "using": "xpath",
+   "value": ".//span[@class='Wphh3N']"
+}
+[1772995676.544][INFO]: Waiting for pending navigations...
+[1772995676.547][INFO]: Done waiting for pending navigations. Status: ok
+[1772995676.563][INFO]: Waiting for pending navigations...
+[1772995676.565][INFO]: Done waiting for pending navigations. Status: ok
+[1772995676.565][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE FindChildElement ERROR no such element: Unable to locate element: {"method":"xpath","selector":".//span[@class='Wphh3N']"}
+  (Session info: chrome=145.0.7632.160)
+[1772995676.569][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND FindChildElement {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.751",
+   "using": "xpath",
+   "value": ".//a[@class='pIpigb']"
+}
+[1772995676.569][INFO]: Waiting for pending navigations...
+[1772995676.571][INFO]: Done waiting for pending navigations. Status: ok
+[1772995676.585][INFO]: Waiting for pending navigations...
+[1772995676.588][INFO]: Done waiting for pending navigations. Status: ok
+[1772995676.588][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE FindChildElement {
+   "element-6066-11e4-a52e-4f735466cecf": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.822"
+}
+[1772995676.592][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND FindChildElement {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.751",
+   "using": "xpath",
+   "value": ".//img[@class='UCc1lI']"
+}
+[1772995676.592][INFO]: Waiting for pending navigations...
+[1772995676.594][INFO]: Done waiting for pending navigations. Status: ok
+[1772995676.609][INFO]: Waiting for pending navigations...
+[1772995676.611][INFO]: Done waiting for pending navigations. Status: ok
+[1772995676.611][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE FindChildElement {
+   "element-6066-11e4-a52e-4f735466cecf": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.823"
+}
+[1772995676.614][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND FindChildElement {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.751",
+   "using": "xpath",
+   "value": ".//span[@class='Wphh3N']"
+}
+[1772995676.614][INFO]: Waiting for pending navigations...
+[1772995676.616][INFO]: Done waiting for pending navigations. Status: ok
+[1772995676.630][INFO]: Waiting for pending navigations...
+[1772995676.632][INFO]: Done waiting for pending navigations. Status: ok
+[1772995676.633][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE FindChildElement ERROR no such element: Unable to locate element: {"method":"xpath","selector":".//span[@class='Wphh3N']"}
+  (Session info: chrome=145.0.7632.160)
+[1772995676.636][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND FindChildElement {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.752",
+   "using": "xpath",
+   "value": ".//a[@class='pIpigb']"
+}
+[1772995676.636][INFO]: Waiting for pending navigations...
+[1772995676.638][INFO]: Done waiting for pending navigations. Status: ok
+[1772995676.653][INFO]: Waiting for pending navigations...
+[1772995676.655][INFO]: Done waiting for pending navigations. Status: ok
+[1772995676.655][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE FindChildElement {
+   "element-6066-11e4-a52e-4f735466cecf": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.824"
+}
+[1772995676.661][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND FindChildElement {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.752",
+   "using": "xpath",
+   "value": ".//img[@class='UCc1lI']"
+}
+[1772995676.661][INFO]: Waiting for pending navigations...
+[1772995676.662][INFO]: Done waiting for pending navigations. Status: ok
+[1772995676.674][INFO]: Waiting for pending navigations...
+[1772995676.676][INFO]: Done waiting for pending navigations. Status: ok
+[1772995676.676][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE FindChildElement {
+   "element-6066-11e4-a52e-4f735466cecf": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.825"
+}
+[1772995676.680][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND FindChildElement {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.752",
+   "using": "xpath",
+   "value": ".//span[@class='Wphh3N']"
+}
+[1772995676.681][INFO]: Waiting for pending navigations...
+[1772995676.682][INFO]: Done waiting for pending navigations. Status: ok
+[1772995676.697][INFO]: Waiting for pending navigations...
+[1772995676.699][INFO]: Done waiting for pending navigations. Status: ok
+[1772995676.699][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE FindChildElement ERROR no such element: Unable to locate element: {"method":"xpath","selector":".//span[@class='Wphh3N']"}
+  (Session info: chrome=145.0.7632.160)
+[1772995676.702][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND FindChildElement {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.753",
+   "using": "xpath",
+   "value": ".//a[@class='pIpigb']"
+}
+[1772995676.702][INFO]: Waiting for pending navigations...
+[1772995676.704][INFO]: Done waiting for pending navigations. Status: ok
+[1772995676.714][INFO]: Waiting for pending navigations...
+[1772995676.716][INFO]: Done waiting for pending navigations. Status: ok
+[1772995676.716][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE FindChildElement {
+   "element-6066-11e4-a52e-4f735466cecf": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.826"
+}
+[1772995676.718][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND FindChildElement {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.753",
+   "using": "xpath",
+   "value": ".//img[@class='UCc1lI']"
+}
+[1772995676.718][INFO]: Waiting for pending navigations...
+[1772995676.719][INFO]: Done waiting for pending navigations. Status: ok
+[1772995676.729][INFO]: Waiting for pending navigations...
+[1772995676.730][INFO]: Done waiting for pending navigations. Status: ok
+[1772995676.730][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE FindChildElement {
+   "element-6066-11e4-a52e-4f735466cecf": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.827"
+}
+[1772995676.733][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND FindChildElement {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.753",
+   "using": "xpath",
+   "value": ".//span[@class='Wphh3N']"
+}
+[1772995676.734][INFO]: Waiting for pending navigations...
+[1772995676.736][INFO]: Done waiting for pending navigations. Status: ok
+[1772995676.747][INFO]: Waiting for pending navigations...
+[1772995676.748][INFO]: Done waiting for pending navigations. Status: ok
+[1772995676.749][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE FindChildElement ERROR no such element: Unable to locate element: {"method":"xpath","selector":".//span[@class='Wphh3N']"}
+  (Session info: chrome=145.0.7632.160)
+[1772995676.752][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND FindChildElement {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.754",
+   "using": "xpath",
+   "value": ".//a[@class='pIpigb']"
+}
+[1772995676.752][INFO]: Waiting for pending navigations...
+[1772995676.753][INFO]: Done waiting for pending navigations. Status: ok
+[1772995676.764][INFO]: Waiting for pending navigations...
+[1772995676.765][INFO]: Done waiting for pending navigations. Status: ok
+[1772995676.765][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE FindChildElement {
+   "element-6066-11e4-a52e-4f735466cecf": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.828"
+}
+[1772995676.769][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND FindChildElement {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.754",
+   "using": "xpath",
+   "value": ".//img[@class='UCc1lI']"
+}
+[1772995676.769][INFO]: Waiting for pending navigations...
+[1772995676.770][INFO]: Done waiting for pending navigations. Status: ok
+[1772995676.781][INFO]: Waiting for pending navigations...
+[1772995676.782][INFO]: Done waiting for pending navigations. Status: ok
+[1772995676.782][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE FindChildElement {
+   "element-6066-11e4-a52e-4f735466cecf": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.829"
+}
+[1772995676.786][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND FindChildElement {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.754",
+   "using": "xpath",
+   "value": ".//span[@class='Wphh3N']"
+}
+[1772995676.786][INFO]: Waiting for pending navigations...
+[1772995676.787][INFO]: Done waiting for pending navigations. Status: ok
+[1772995676.797][INFO]: Waiting for pending navigations...
+[1772995676.799][INFO]: Done waiting for pending navigations. Status: ok
+[1772995676.799][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE FindChildElement ERROR no such element: Unable to locate element: {"method":"xpath","selector":".//span[@class='Wphh3N']"}
+  (Session info: chrome=145.0.7632.160)
+[1772995676.803][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND FindChildElement {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.755",
+   "using": "xpath",
+   "value": ".//a[@class='pIpigb']"
+}
+[1772995676.803][INFO]: Waiting for pending navigations...
+[1772995676.804][INFO]: Done waiting for pending navigations. Status: ok
+[1772995676.814][INFO]: Waiting for pending navigations...
+[1772995676.815][INFO]: Done waiting for pending navigations. Status: ok
+[1772995676.815][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE FindChildElement {
+   "element-6066-11e4-a52e-4f735466cecf": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.830"
+}
+[1772995676.817][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND FindChildElement {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.755",
+   "using": "xpath",
+   "value": ".//img[@class='UCc1lI']"
+}
+[1772995676.817][INFO]: Waiting for pending navigations...
+[1772995676.819][INFO]: Done waiting for pending navigations. Status: ok
+[1772995676.829][INFO]: Waiting for pending navigations...
+[1772995676.830][INFO]: Done waiting for pending navigations. Status: ok
+[1772995676.830][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE FindChildElement {
+   "element-6066-11e4-a52e-4f735466cecf": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.831"
+}
+[1772995676.833][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND FindChildElement {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.755",
+   "using": "xpath",
+   "value": ".//span[@class='Wphh3N']"
+}
+[1772995676.833][INFO]: Waiting for pending navigations...
+[1772995676.835][INFO]: Done waiting for pending navigations. Status: ok
+[1772995676.846][INFO]: Waiting for pending navigations...
+[1772995676.848][INFO]: Done waiting for pending navigations. Status: ok
+[1772995676.848][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE FindChildElement ERROR no such element: Unable to locate element: {"method":"xpath","selector":".//span[@class='Wphh3N']"}
+  (Session info: chrome=145.0.7632.160)
+[1772995676.851][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND FindChildElement {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.756",
+   "using": "xpath",
+   "value": ".//a[@class='pIpigb']"
+}
+[1772995676.851][INFO]: Waiting for pending navigations...
+[1772995676.853][INFO]: Done waiting for pending navigations. Status: ok
+[1772995676.865][INFO]: Waiting for pending navigations...
+[1772995676.867][INFO]: Done waiting for pending navigations. Status: ok
+[1772995676.867][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE FindChildElement {
+   "element-6066-11e4-a52e-4f735466cecf": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.832"
+}
+[1772995676.870][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND FindChildElement {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.756",
+   "using": "xpath",
+   "value": ".//img[@class='UCc1lI']"
+}
+[1772995676.870][INFO]: Waiting for pending navigations...
+[1772995676.871][INFO]: Done waiting for pending navigations. Status: ok
+[1772995676.881][INFO]: Waiting for pending navigations...
+[1772995676.883][INFO]: Done waiting for pending navigations. Status: ok
+[1772995676.883][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE FindChildElement {
+   "element-6066-11e4-a52e-4f735466cecf": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.833"
+}
+[1772995676.886][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND FindChildElement {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.756",
+   "using": "xpath",
+   "value": ".//span[@class='Wphh3N']"
+}
+[1772995676.886][INFO]: Waiting for pending navigations...
+[1772995676.888][INFO]: Done waiting for pending navigations. Status: ok
+[1772995676.912][INFO]: Waiting for pending navigations...
+[1772995676.916][INFO]: Done waiting for pending navigations. Status: ok
+[1772995676.916][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE FindChildElement ERROR no such element: Unable to locate element: {"method":"xpath","selector":".//span[@class='Wphh3N']"}
+  (Session info: chrome=145.0.7632.160)
+[1772995676.923][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND FindChildElement {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.757",
+   "using": "xpath",
+   "value": ".//a[@class='pIpigb']"
+}
+[1772995676.923][INFO]: Waiting for pending navigations...
+[1772995676.929][INFO]: Done waiting for pending navigations. Status: ok
+[1772995676.957][INFO]: Waiting for pending navigations...
+[1772995676.958][INFO]: Done waiting for pending navigations. Status: ok
+[1772995676.958][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE FindChildElement {
+   "element-6066-11e4-a52e-4f735466cecf": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.834"
+}
+[1772995676.962][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND FindChildElement {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.757",
+   "using": "xpath",
+   "value": ".//img[@class='UCc1lI']"
+}
+[1772995676.962][INFO]: Waiting for pending navigations...
+[1772995676.964][INFO]: Done waiting for pending navigations. Status: ok
+[1772995676.976][INFO]: Waiting for pending navigations...
+[1772995676.978][INFO]: Done waiting for pending navigations. Status: ok
+[1772995676.979][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE FindChildElement {
+   "element-6066-11e4-a52e-4f735466cecf": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.835"
+}
+[1772995676.982][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND FindChildElement {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.757",
+   "using": "xpath",
+   "value": ".//span[@class='Wphh3N']"
+}
+[1772995676.983][INFO]: Waiting for pending navigations...
+[1772995676.985][INFO]: Done waiting for pending navigations. Status: ok
+[1772995677.003][INFO]: Waiting for pending navigations...
+[1772995677.005][INFO]: Done waiting for pending navigations. Status: ok
+[1772995677.005][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE FindChildElement ERROR no such element: Unable to locate element: {"method":"xpath","selector":".//span[@class='Wphh3N']"}
+  (Session info: chrome=145.0.7632.160)
+[1772995677.011][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND FindChildElement {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.758",
+   "using": "xpath",
+   "value": ".//a[@class='pIpigb']"
+}
+[1772995677.012][INFO]: Waiting for pending navigations...
+[1772995677.014][INFO]: Done waiting for pending navigations. Status: ok
+[1772995677.027][INFO]: Waiting for pending navigations...
+[1772995677.028][INFO]: Done waiting for pending navigations. Status: ok
+[1772995677.028][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE FindChildElement {
+   "element-6066-11e4-a52e-4f735466cecf": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.836"
+}
+[1772995677.031][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND FindChildElement {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.758",
+   "using": "xpath",
+   "value": ".//img[@class='UCc1lI']"
+}
+[1772995677.031][INFO]: Waiting for pending navigations...
+[1772995677.033][INFO]: Done waiting for pending navigations. Status: ok
+[1772995677.048][INFO]: Waiting for pending navigations...
+[1772995677.050][INFO]: Done waiting for pending navigations. Status: ok
+[1772995677.050][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE FindChildElement {
+   "element-6066-11e4-a52e-4f735466cecf": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.837"
+}
+[1772995677.053][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND FindChildElement {
+   "id": "f.DE4CB31DDBF4AAAC5011770682083859.d.DBF688CAD0E915454118140993F82E28.e.758",
+   "using": "xpath",
+   "value": ".//span[@class='Wphh3N']"
+}
+[1772995677.054][INFO]: Waiting for pending navigations...
+[1772995677.056][INFO]: Done waiting for pending navigations. Status: ok
+[1772995677.072][INFO]: Waiting for pending navigations...
+[1772995677.075][INFO]: Done waiting for pending navigations. Status: ok
+[1772995677.075][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE FindChildElement ERROR no such element: Unable to locate element: {"method":"xpath","selector":".//span[@class='Wphh3N']"}
+  (Session info: chrome=145.0.7632.160)
+[1772995677.085][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] COMMAND CloseWindow {
+}
+[1772995677.293][INFO]: [5dba9df0b54c3377f296e7a4e55760c0] RESPONSE CloseWindow [  ]
