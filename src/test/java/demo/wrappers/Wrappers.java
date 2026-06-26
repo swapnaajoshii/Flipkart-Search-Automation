@@ -1,7 +1,7 @@
 package demo.wrappers;
 
 import java.time.Duration;
-import java.util.List;
+import java.util.*;
 
 import org.openqa.selenium.By;
 import org.openqa.selenium.WebElement;
@@ -120,40 +120,36 @@ public class Wrappers {
             Thread.sleep(3000);
             
             List<WebElement> products = driver.findElements(By.xpath("//div[@class='RGLWAk']"));
-            String[][] productData = new String[products.size()][3];
-            int validCount = 0;
+            List<HashMap<String, String>> productList = new ArrayList<>();
             
-            for (int i = 0; i < products.size(); i++) {
+            for (WebElement product : products) {
                 try {
-                    WebElement titleElement = products.get(i).findElement(By.xpath(".//a[@class='pIpigb']"));
-                    WebElement imageElement = products.get(i).findElement(By.xpath(".//img[@class='UCc1lI']"));
-                    WebElement reviewElement = products.get(i).findElement(By.xpath(".//span[@class='Wphh3N']"));
+                    WebElement titleElement = product.findElement(By.xpath(".//a[@class='pIpigb']"));
+                    WebElement imageElement = product.findElement(By.xpath(".//img[@class='UCc1lI']"));
+                    WebElement reviewElement = product.findElement(By.xpath(".//span[@class='Wphh3N']"));
                     
                     String title = titleElement.getText();
                     String imageUrl = imageElement.getAttribute("src");
                     String reviewText = reviewElement.getText().replace(",", "").replace("(", "").replace(")", "").trim();
                     
                     if (!reviewText.isEmpty() && Integer.parseInt(reviewText) > 0) {
-                        productData[validCount][0] = title;
-                        productData[validCount][1] = imageUrl;
-                        productData[validCount][2] = reviewText;
-                        validCount++;
+                        HashMap<String, String> productMap = new HashMap<>();
+                        productMap.put("title", title);
+                        productMap.put("imageUrl", imageUrl);
+                        productMap.put("reviewCount", reviewText);
+                        productList.add(productMap);
                     }
                 } catch (Exception e) {}
             }
             
-            for (int i = 0; i < validCount - 1; i++) {
-                for (int j = 0; j < validCount - i - 1; j++) {
-                    if (Integer.parseInt(productData[j][2]) < Integer.parseInt(productData[j + 1][2])) {
-                        String[] temp = productData[j];
-                        productData[j] = productData[j + 1];
-                        productData[j + 1] = temp;
-                    }
-                }
-            }
+            productList.sort((p1, p2) -> Integer.compare(
+                Integer.parseInt(p2.get("reviewCount")), 
+                Integer.parseInt(p1.get("reviewCount"))
+            ));
             
-            for (int i = 0; i < topN && i < validCount; i++) {
-                System.out.println("Title: " + productData[i][0] + ", Image URL: " + productData[i][1]);
+            for (int i = 0; i < topN && i < productList.size(); i++) {
+                HashMap<String, String> product = productList.get(i);
+                System.out.println("Title: " + product.get("title") + ", Image URL: " + product.get("imageUrl"));
             }
         } catch (Exception e) {
             e.printStackTrace();
